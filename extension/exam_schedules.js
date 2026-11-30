@@ -1,4 +1,4 @@
-// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 29.11.2026 22:09
+// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 30.11.2026 16:42
 window.EXAM_DATA = {
   "meta": {
     "term": "2026-2027 Güz Dönemi",
@@ -8,7 +8,7 @@ window.EXAM_DATA = {
     "finalized_count": 29,
     "draft_count": 1,
     "not_announced_count": 2,
-    "last_updated": "29.11.2026 22:09"
+    "last_updated": "30.11.2026 16:42"
   },
   "departments": {
     "bilgisayar": {
@@ -1173,7 +1173,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:39"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -10083,7 +10083,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "cevre": {
       "key": "cevre",
@@ -10611,7 +10611,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "insaat": {
       "key": "insaat",
@@ -11895,7 +11895,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "gida": {
       "key": "gida",
@@ -11906,7 +11906,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "fizik": {
       "key": "fizik",
@@ -12274,7 +12274,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "endustri": {
       "key": "endustri",
@@ -13438,7 +13438,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "elektrik": {
       "key": "elektrik",
@@ -13449,7 +13449,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "kimya": {
       "key": "kimya",
@@ -17820,7 +17820,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "29.11.2026 22:07"
+      "last_checked": "30.11.2026 16:40"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -29149,7 +29149,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:40"
     },
     "makine": {
       "key": "makine",
@@ -33690,7 +33690,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "matematik": {
       "key": "matematik",
@@ -34290,7 +34290,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "mekatronik": {
       "key": "mekatronik",
@@ -35438,7 +35438,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "mekatroniking": {
       "key": "mekatroniking",
@@ -36586,7 +36586,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "metalurji": {
       "key": "metalurji",
@@ -36600,7 +36600,7 @@ window.EXAM_DATA = {
         {
           "title": "2026-2027 Güz Dönemi Kesinleşmiş Arasınav Programı",
           "date": "27.10.2026",
-          "url": "https://mdbf.btu.edu.tr//tr/metalurji/duyuru/detay/55232/2026-2027-güz-dönemi-kesinleşmiş-arasınav-programı",
+          "url": "https://mdbf.btu.edu.tr/tr/metalurji/duyuru/detay/55232/2026-2027-güz-dönemi-kesinleşmiş-arasınav-programı",
           "files": [
             {
               "title": "Sınav Programı",
@@ -41190,7 +41190,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "polimer": {
       "key": "polimer",
@@ -42114,7 +42114,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -43050,7 +43050,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -43438,7 +43438,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -43886,7 +43886,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "ui": {
       "key": "ui",
@@ -44294,7 +44294,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -44762,7 +44762,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "utl": {
       "key": "utl",
@@ -45410,7 +45410,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:41"
     },
     "isletme": {
       "key": "isletme",
@@ -45838,7 +45838,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:42"
     },
     "imtb": {
       "key": "imtb",
@@ -45864,7 +45864,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "29.11.2026 22:08"
+      "last_checked": "30.11.2026 16:42"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -46592,7 +46592,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -46740,7 +46740,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "sehir": {
       "key": "sehir",
@@ -46766,7 +46766,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -47154,7 +47154,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -47742,7 +47742,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "orman": {
       "key": "orman",
@@ -48490,7 +48490,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "diy": {
       "key": "diy",
@@ -48744,7 +48744,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     },
     "gigm": {
       "key": "gigm",
@@ -48770,7 +48770,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "29.11.2026 22:09"
+      "last_checked": "30.11.2026 16:42"
     }
   }
 };

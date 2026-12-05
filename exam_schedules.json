@@ -7,7 +7,7 @@
     "finalized_count": 28,
     "draft_count": 1,
     "not_announced_count": 3,
-    "last_updated": "04.12.2026 22:28"
+    "last_updated": "05.12.2026 14:10"
   },
   "departments": {
     "bilgisayar": {
@@ -1172,7 +1172,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -5633,7 +5633,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "cevre": {
       "key": "cevre",
@@ -6161,7 +6161,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "insaat": {
       "key": "insaat",
@@ -6172,7 +6172,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "gida": {
       "key": "gida",
@@ -6183,7 +6183,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "fizik": {
       "key": "fizik",
@@ -6551,7 +6551,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "endustri": {
       "key": "endustri",
@@ -6583,7 +6583,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "elektrik": {
       "key": "elektrik",
@@ -6594,7 +6594,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "04.12.2026 22:26"
+      "last_checked": "05.12.2026 14:08"
     },
     "kimya": {
       "key": "kimya",
@@ -10965,7 +10965,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:08"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -22294,7 +22294,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "makine": {
       "key": "makine",
@@ -26835,7 +26835,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "matematik": {
       "key": "matematik",
@@ -27435,7 +27435,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "mekatronik": {
       "key": "mekatronik",
@@ -28583,7 +28583,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "mekatroniking": {
       "key": "mekatroniking",
@@ -29731,7 +29731,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "metalurji": {
       "key": "metalurji",
@@ -34335,7 +34335,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "polimer": {
       "key": "polimer",
@@ -35259,7 +35259,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -35733,7 +35733,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:27"
+      "last_checked": "05.12.2026 14:09"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -36121,7 +36121,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -36569,7 +36569,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "ui": {
       "key": "ui",
@@ -36977,7 +36977,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -37445,7 +37445,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "utl": {
       "key": "utl",
@@ -38093,7 +38093,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "isletme": {
       "key": "isletme",
@@ -38521,7 +38521,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "imtb": {
       "key": "imtb",
@@ -38547,7 +38547,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -39275,7 +39275,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -39289,7 +39289,7 @@
         {
           "title": "2026-2027 Güz Dönemi Ara Sınav Programı",
           "date": "09.10.2026",
-          "url": "https://mtf.btu.edu.tr//tr/mimarlik/duyuru/detay/55084/2026-2027-güz-dönemi-ara-sınav-programı",
+          "url": "https://mtf.btu.edu.tr/tr/mimarlik/duyuru/detay/55084/2026-2027-güz-dönemi-ara-sınav-programı",
           "files": [
             {
               "title": "https://depo.btu.edu.tr/img/duyurular//1791556518_68db51bb91392b82e68f.pdf",
@@ -39421,9 +39421,16 @@
               "raw_session": "DİPLOMA PROJESİ (238) Dijital Teslim: 05.11.2026 23:59 Elden Teslim: 06.11.2026 09:00-10:00 Jüri: 06.11.2026 10:00-17:00"
             }
           ]
+        },
+        {
+          "title": "2026-2027 Güz Dönemi Taslak Ara Sınav Programı",
+          "date": "07.10.2026",
+          "url": "https://mtf.btu.edu.tr/tr/mimarlik/duyuru/detay/55064/2026-2027-güz-dönemi-taslak-ara-sınav-programı",
+          "files": [],
+          "exam_items": []
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "sehir": {
       "key": "sehir",
@@ -39449,7 +39456,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -39837,7 +39844,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -40425,7 +40432,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "orman": {
       "key": "orman",
@@ -41173,7 +41180,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "diy": {
       "key": "diy",
@@ -41427,7 +41434,7 @@
           ]
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     },
     "gigm": {
       "key": "gigm",
@@ -41453,7 +41460,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "04.12.2026 22:28"
+      "last_checked": "05.12.2026 14:10"
     }
   }
 }

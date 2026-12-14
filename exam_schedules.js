@@ -1,14 +1,14 @@
-// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 13.12.2026 19:54
+// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 14.12.2026 22:06
 window.EXAM_DATA = {
   "meta": {
     "term": "2026-2027 Güz Dönemi",
     "exam_type": "Ara Sınav (Vize)",
     "total_departments": 32,
-    "announced_count": 29,
-    "finalized_count": 28,
+    "announced_count": 27,
+    "finalized_count": 26,
     "draft_count": 1,
-    "not_announced_count": 3,
-    "last_updated": "13.12.2026 19:54"
+    "not_announced_count": 5,
+    "last_updated": "14.12.2026 22:06"
   },
   "departments": {
     "bilgisayar": {
@@ -597,7 +597,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:51"
+      "last_checked": "14.12.2026 22:03"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -9507,7 +9507,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:51"
+      "last_checked": "14.12.2026 22:03"
     },
     "cevre": {
       "key": "cevre",
@@ -10035,7 +10035,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:51"
+      "last_checked": "14.12.2026 22:03"
     },
     "insaat": {
       "key": "insaat",
@@ -11319,7 +11319,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:51"
+      "last_checked": "14.12.2026 22:04"
     },
     "gida": {
       "key": "gida",
@@ -11330,7 +11330,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "fizik": {
       "key": "fizik",
@@ -11341,7 +11341,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "endustri": {
       "key": "endustri",
@@ -11373,7 +11373,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "elektrik": {
       "key": "elektrik",
@@ -11384,7 +11384,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "kimya": {
       "key": "kimya",
@@ -15755,7 +15755,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -27084,7 +27084,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "makine": {
       "key": "makine",
@@ -31625,7 +31625,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "matematik": {
       "key": "matematik",
@@ -36707,1115 +36707,29 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:52"
+      "last_checked": "14.12.2026 22:04"
     },
     "mekatronik": {
       "key": "mekatronik",
       "name": "Mekatronik Mühendisliği",
       "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
       "url": "https://mdbf.btu.edu.tr/tr/mekatronik",
-      "has_announcement": true,
-      "status": "FINAL",
-      "status_label": "Kesinleşmiş Program",
-      "announcements": [
-        {
-          "title": "2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Arasınav Programı",
-          "date": "20.10.2026",
-          "url": "https://mdbf.btu.edu.tr/tr/mekatronik/duyuru/detay/55193/2026-2027-eğitim-öğretim-yılı-güz-dönemi-arasınav-programı",
-          "files": [
-            {
-              "title": "Doktora Yeterlilik Sınavı",
-              "url": "https://depo.btu.edu.tr/img/sayfa//1723205283_bbc88a68063e225f033f.pdf",
-              "ext": "pdf",
-              "exam_items": []
-            },
-            {
-              "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
-              "url": "https://depo.btu.edu.tr/img/duyurular//1792486110_f74dde33a3102e2cb93d.pdf",
-              "ext": "pdf",
-              "exam_items": [
-                {
-                  "code": "MEK0309",
-                  "name": "Olasılık ve İstatistik",
-                  "date": "02.11.2026",
-                  "time": "13:00",
-                  "instructor": "Arş. Gör. Dr. FATİH ONAY",
-                  "grade": "3",
-                  "classrooms": "E‐346, E‐331",
-                  "raw_session": "02/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MCH0111",
-                  "name": "Introduction to Mechatronics Engineering",
-                  "date": "04.11.2026",
-                  "time": "13:00",
-                  "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-                  "grade": "1",
-                  "classrooms": "G‐252",
-                  "raw_session": "04/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MCH0113",
-                  "name": "Computer Programming I",
-                  "date": "06.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-                  "grade": "1",
-                  "classrooms": "G‐251",
-                  "raw_session": "06/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MCH0313",
-                  "name": "Electric Machines and Energy Conversion",
-                  "date": "03.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-                  "grade": "3",
-                  "classrooms": "E‐331",
-                  "raw_session": "03/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MAT0101",
-                  "name": "Matematik I",
-                  "date": "02.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-                  "grade": "1",
-                  "classrooms": "E‐348, E‐446, E‐124",
-                  "raw_session": "02/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MAT0103",
-                  "name": "Lineer Cebir",
-                  "date": "03.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-                  "grade": "1",
-                  "classrooms": "E‐347, E‐348, E‐125",
-                  "raw_session": "03/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MCH0315",
-                  "name": "Measurement Techniques and Instrumentation",
-                  "date": "05.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-                  "grade": "3",
-                  "classrooms": "G‐Z54",
-                  "raw_session": "05/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0307",
-                  "name": "Mikrodenetleyiciler",
-                  "date": "04.11.2026",
-                  "time": "09:00",
-                  "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-                  "grade": "3",
-                  "classrooms": "E‐348, E‐125",
-                  "raw_session": "04/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MKT0311",
-                  "name": "Mikroişlemci Tabanlı Sistem Tasarımı",
-                  "date": "04.11.2026",
-                  "time": "09:00",
-                  "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-                  "grade": "3",
-                  "classrooms": "E‐225",
-                  "raw_session": "04/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0305",
-                  "name": "Makine Elemanları",
-                  "date": "06.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. MEHMET ONUR GENÇ",
-                  "grade": "3",
-                  "classrooms": "G‐153, G‐Z54",
-                  "raw_session": "06/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0203",
-                  "name": "Mantık Devreleri",
-                  "date": "01.11.2026",
-                  "time": "13:00",
-                  "instructor": "Doç. Dr. MURAT PEKER",
-                  "grade": "2",
-                  "classrooms": "E‐446, E‐447, E‐448, E‐406",
-                  "raw_session": "01/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MCH0311",
-                  "name": "Control Systems II",
-                  "date": "01.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-                  "grade": "3",
-                  "classrooms": "E‐241",
-                  "raw_session": "01/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MECH0201",
-                  "name": "Engineering Mechanics ‐Statics",
-                  "date": "02.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-                  "grade": "2",
-                  "classrooms": "E‐124",
-                  "raw_session": "02/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0205",
-                  "name": "Mühendislik Mekaniği I",
-                  "date": "02.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-                  "grade": "2",
-                  "classrooms": "E‐348, E‐446, E‐139",
-                  "raw_session": "02/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0103",
-                  "name": "Malzeme Bilimi",
-                  "date": "05.11.2026",
-                  "time": "09:00",
-                  "instructor": "Doç. Dr. İSMAİL ÖZTÜRK",
-                  "grade": "1",
-                  "classrooms": "E‐104, E‐346, E‐124",
-                  "raw_session": "05/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0201",
-                  "name": "Elektronik I",
-                  "date": "04.11.2026",
-                  "time": "11:00",
-                  "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-                  "grade": "2",
-                  "classrooms": "E‐104, E‐346, E‐347",
-                  "raw_session": "04/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MKT0211",
-                  "name": "Elektronik I",
-                  "date": "04.11.2026",
-                  "time": "11:00",
-                  "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-                  "grade": "2",
-                  "classrooms": "E‐347",
-                  "raw_session": "04/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0105",
-                  "name": "Mekatronik Mühendisliğine Giriş",
-                  "date": "04.11.2026",
-                  "time": "13:00",
-                  "instructor": "Dr. Öğr. Üyesi OĞUZ MISIR",
-                  "grade": "1",
-                  "classrooms": "G‐154, G‐251, G‐Z54",
-                  "raw_session": "04/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MEK0101",
-                  "name": "Bilgisayar Programlama I",
-                  "date": "06.11.2026",
-                  "time": "09:00",
-                  "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-                  "grade": "1",
-                  "classrooms": "G‐152, G‐Z54",
-                  "raw_session": "06/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0101",
-                  "name": "Bilgisayar Programlama I",
-                  "date": "06.11.2026",
-                  "time": "09:00",
-                  "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-                  "grade": "1",
-                  "classrooms": "G‐153, G‐154",
-                  "raw_session": "06/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0207",
-                  "name": "Sayısal Yöntemler",
-                  "date": "03.11.2026",
-                  "time": "11:00",
-                  "instructor": "Dr. Öğr. Üyesi İLHAN TUNÇ",
-                  "grade": "2",
-                  "classrooms": "E‐447, E‐448, E‐406",
-                  "raw_session": "03/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MAT0291",
-                  "name": "Diferansiyel Denklemler",
-                  "date": "05.11.2026",
-                  "time": "15:00",
-                  "instructor": "Dış Grv. MÜGE TOGAN",
-                  "grade": "2",
-                  "classrooms": "G‐Z04, G‐Z05, G‐Z51",
-                  "raw_session": "05/11/2026 15.00‐16.45"
-                },
-                {
-                  "code": "MEK0301",
-                  "name": "Elektrik Makineleri",
-                  "date": "03.11.2026",
-                  "time": "09:00",
-                  "instructor": "Prof. Dr. AHMET FENERCİOĞLU",
-                  "grade": "3",
-                  "classrooms": "E‐447, E‐103",
-                  "raw_session": "03/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0311",
-                  "name": "Ölçme Tekniği ve Enstrümantasyon",
-                  "date": "05.11.2026",
-                  "time": "11:00",
-                  "instructor": "Prof. Dr. AHMET MERT",
-                  "grade": "3",
-                  "classrooms": "G‐153, G‐Z53",
-                  "raw_session": "05/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0303",
-                  "name": "Kontrol Sistemleri II",
-                  "date": "01.11.2026",
-                  "time": "11:00",
-                  "instructor": "Prof. Dr. GÖKHAN GELEN",
-                  "grade": "3",
-                  "classrooms": "E‐140, E‐240, E‐404",
-                  "raw_session": "01/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "FZK0101",
-                  "name": "Fizik I",
-                  "date": "01.11.2026",
-                  "time": "11:00",
-                  "instructor": "Prof. Dr. SONGÜL AKBULUT ÖZEN",
-                  "grade": "1",
-                  "classrooms": "E‐348, E‐446, E‐125",
-                  "raw_session": "01/11/2026 11.00‐12.45"
-                }
-              ]
-            }
-          ],
-          "exam_items": [
-            {
-              "code": "MEK0309",
-              "name": "Olasılık ve İstatistik",
-              "date": "02.11.2026",
-              "time": "13:00",
-              "instructor": "Arş. Gör. Dr. FATİH ONAY",
-              "grade": "3",
-              "classrooms": "E‐346, E‐331",
-              "raw_session": "02/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MCH0111",
-              "name": "Introduction to Mechatronics Engineering",
-              "date": "04.11.2026",
-              "time": "13:00",
-              "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-              "grade": "1",
-              "classrooms": "G‐252",
-              "raw_session": "04/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MCH0113",
-              "name": "Computer Programming I",
-              "date": "06.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-              "grade": "1",
-              "classrooms": "G‐251",
-              "raw_session": "06/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MCH0313",
-              "name": "Electric Machines and Energy Conversion",
-              "date": "03.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-              "grade": "3",
-              "classrooms": "E‐331",
-              "raw_session": "03/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MAT0101",
-              "name": "Matematik I",
-              "date": "02.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-              "grade": "1",
-              "classrooms": "E‐348, E‐446, E‐124",
-              "raw_session": "02/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MAT0103",
-              "name": "Lineer Cebir",
-              "date": "03.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-              "grade": "1",
-              "classrooms": "E‐347, E‐348, E‐125",
-              "raw_session": "03/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MCH0315",
-              "name": "Measurement Techniques and Instrumentation",
-              "date": "05.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-              "grade": "3",
-              "classrooms": "G‐Z54",
-              "raw_session": "05/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0307",
-              "name": "Mikrodenetleyiciler",
-              "date": "04.11.2026",
-              "time": "09:00",
-              "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-              "grade": "3",
-              "classrooms": "E‐348, E‐125",
-              "raw_session": "04/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MKT0311",
-              "name": "Mikroişlemci Tabanlı Sistem Tasarımı",
-              "date": "04.11.2026",
-              "time": "09:00",
-              "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-              "grade": "3",
-              "classrooms": "E‐225",
-              "raw_session": "04/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0305",
-              "name": "Makine Elemanları",
-              "date": "06.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. MEHMET ONUR GENÇ",
-              "grade": "3",
-              "classrooms": "G‐153, G‐Z54",
-              "raw_session": "06/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0203",
-              "name": "Mantık Devreleri",
-              "date": "01.11.2026",
-              "time": "13:00",
-              "instructor": "Doç. Dr. MURAT PEKER",
-              "grade": "2",
-              "classrooms": "E‐446, E‐447, E‐448, E‐406",
-              "raw_session": "01/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MCH0311",
-              "name": "Control Systems II",
-              "date": "01.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-              "grade": "3",
-              "classrooms": "E‐241",
-              "raw_session": "01/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MECH0201",
-              "name": "Engineering Mechanics ‐Statics",
-              "date": "02.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-              "grade": "2",
-              "classrooms": "E‐124",
-              "raw_session": "02/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0205",
-              "name": "Mühendislik Mekaniği I",
-              "date": "02.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-              "grade": "2",
-              "classrooms": "E‐348, E‐446, E‐139",
-              "raw_session": "02/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0103",
-              "name": "Malzeme Bilimi",
-              "date": "05.11.2026",
-              "time": "09:00",
-              "instructor": "Doç. Dr. İSMAİL ÖZTÜRK",
-              "grade": "1",
-              "classrooms": "E‐104, E‐346, E‐124",
-              "raw_session": "05/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0201",
-              "name": "Elektronik I",
-              "date": "04.11.2026",
-              "time": "11:00",
-              "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-              "grade": "2",
-              "classrooms": "E‐104, E‐346, E‐347",
-              "raw_session": "04/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MKT0211",
-              "name": "Elektronik I",
-              "date": "04.11.2026",
-              "time": "11:00",
-              "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-              "grade": "2",
-              "classrooms": "E‐347",
-              "raw_session": "04/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0105",
-              "name": "Mekatronik Mühendisliğine Giriş",
-              "date": "04.11.2026",
-              "time": "13:00",
-              "instructor": "Dr. Öğr. Üyesi OĞUZ MISIR",
-              "grade": "1",
-              "classrooms": "G‐154, G‐251, G‐Z54",
-              "raw_session": "04/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MEK0101",
-              "name": "Bilgisayar Programlama I",
-              "date": "06.11.2026",
-              "time": "09:00",
-              "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-              "grade": "1",
-              "classrooms": "G‐152, G‐Z54",
-              "raw_session": "06/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0101",
-              "name": "Bilgisayar Programlama I",
-              "date": "06.11.2026",
-              "time": "09:00",
-              "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-              "grade": "1",
-              "classrooms": "G‐153, G‐154",
-              "raw_session": "06/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0207",
-              "name": "Sayısal Yöntemler",
-              "date": "03.11.2026",
-              "time": "11:00",
-              "instructor": "Dr. Öğr. Üyesi İLHAN TUNÇ",
-              "grade": "2",
-              "classrooms": "E‐447, E‐448, E‐406",
-              "raw_session": "03/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MAT0291",
-              "name": "Diferansiyel Denklemler",
-              "date": "05.11.2026",
-              "time": "15:00",
-              "instructor": "Dış Grv. MÜGE TOGAN",
-              "grade": "2",
-              "classrooms": "G‐Z04, G‐Z05, G‐Z51",
-              "raw_session": "05/11/2026 15.00‐16.45"
-            },
-            {
-              "code": "MEK0301",
-              "name": "Elektrik Makineleri",
-              "date": "03.11.2026",
-              "time": "09:00",
-              "instructor": "Prof. Dr. AHMET FENERCİOĞLU",
-              "grade": "3",
-              "classrooms": "E‐447, E‐103",
-              "raw_session": "03/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0311",
-              "name": "Ölçme Tekniği ve Enstrümantasyon",
-              "date": "05.11.2026",
-              "time": "11:00",
-              "instructor": "Prof. Dr. AHMET MERT",
-              "grade": "3",
-              "classrooms": "G‐153, G‐Z53",
-              "raw_session": "05/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0303",
-              "name": "Kontrol Sistemleri II",
-              "date": "01.11.2026",
-              "time": "11:00",
-              "instructor": "Prof. Dr. GÖKHAN GELEN",
-              "grade": "3",
-              "classrooms": "E‐140, E‐240, E‐404",
-              "raw_session": "01/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "FZK0101",
-              "name": "Fizik I",
-              "date": "01.11.2026",
-              "time": "11:00",
-              "instructor": "Prof. Dr. SONGÜL AKBULUT ÖZEN",
-              "grade": "1",
-              "classrooms": "E‐348, E‐446, E‐125",
-              "raw_session": "01/11/2026 11.00‐12.45"
-            }
-          ]
-        }
-      ],
-      "last_checked": "13.12.2026 19:53"
+      "has_announcement": false,
+      "status": "PENDING",
+      "status_label": "Henüz Yayınlanmadı",
+      "announcements": [],
+      "last_checked": "14.12.2026 22:04"
     },
     "mekatroniking": {
       "key": "mekatroniking",
       "name": "Mekatronik Mühendisliği (İngilizce)",
       "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
       "url": "https://mdbf.btu.edu.tr/tr/mekatronik",
-      "has_announcement": true,
-      "status": "FINAL",
-      "status_label": "Kesinleşmiş Program",
-      "announcements": [
-        {
-          "title": "2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Arasınav Programı",
-          "date": "20.10.2026",
-          "url": "https://mdbf.btu.edu.tr/tr/mekatronik/duyuru/detay/55193/2026-2027-eğitim-öğretim-yılı-güz-dönemi-arasınav-programı",
-          "files": [
-            {
-              "title": "Doktora Yeterlilik Sınavı",
-              "url": "https://depo.btu.edu.tr/img/sayfa//1723205283_bbc88a68063e225f033f.pdf",
-              "ext": "pdf",
-              "exam_items": []
-            },
-            {
-              "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
-              "url": "https://depo.btu.edu.tr/img/duyurular//1792486110_f74dde33a3102e2cb93d.pdf",
-              "ext": "pdf",
-              "exam_items": [
-                {
-                  "code": "MEK0309",
-                  "name": "Olasılık ve İstatistik",
-                  "date": "02.11.2026",
-                  "time": "13:00",
-                  "instructor": "Arş. Gör. Dr. FATİH ONAY",
-                  "grade": "3",
-                  "classrooms": "E‐346, E‐331",
-                  "raw_session": "02/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MCH0111",
-                  "name": "Introduction to Mechatronics Engineering",
-                  "date": "04.11.2026",
-                  "time": "13:00",
-                  "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-                  "grade": "1",
-                  "classrooms": "G‐252",
-                  "raw_session": "04/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MCH0113",
-                  "name": "Computer Programming I",
-                  "date": "06.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-                  "grade": "1",
-                  "classrooms": "G‐251",
-                  "raw_session": "06/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MCH0313",
-                  "name": "Electric Machines and Energy Conversion",
-                  "date": "03.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-                  "grade": "3",
-                  "classrooms": "E‐331",
-                  "raw_session": "03/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MAT0101",
-                  "name": "Matematik I",
-                  "date": "02.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-                  "grade": "1",
-                  "classrooms": "E‐348, E‐446, E‐124",
-                  "raw_session": "02/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MAT0103",
-                  "name": "Lineer Cebir",
-                  "date": "03.11.2026",
-                  "time": "09:00",
-                  "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-                  "grade": "1",
-                  "classrooms": "E‐347, E‐348, E‐125",
-                  "raw_session": "03/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MCH0315",
-                  "name": "Measurement Techniques and Instrumentation",
-                  "date": "05.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-                  "grade": "3",
-                  "classrooms": "G‐Z54",
-                  "raw_session": "05/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0307",
-                  "name": "Mikrodenetleyiciler",
-                  "date": "04.11.2026",
-                  "time": "09:00",
-                  "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-                  "grade": "3",
-                  "classrooms": "E‐348, E‐125",
-                  "raw_session": "04/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MKT0311",
-                  "name": "Mikroişlemci Tabanlı Sistem Tasarımı",
-                  "date": "04.11.2026",
-                  "time": "09:00",
-                  "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-                  "grade": "3",
-                  "classrooms": "E‐225",
-                  "raw_session": "04/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0305",
-                  "name": "Makine Elemanları",
-                  "date": "06.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. MEHMET ONUR GENÇ",
-                  "grade": "3",
-                  "classrooms": "G‐153, G‐Z54",
-                  "raw_session": "06/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0203",
-                  "name": "Mantık Devreleri",
-                  "date": "01.11.2026",
-                  "time": "13:00",
-                  "instructor": "Doç. Dr. MURAT PEKER",
-                  "grade": "2",
-                  "classrooms": "E‐446, E‐447, E‐448, E‐406",
-                  "raw_session": "01/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MCH0311",
-                  "name": "Control Systems II",
-                  "date": "01.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-                  "grade": "3",
-                  "classrooms": "E‐241",
-                  "raw_session": "01/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MECH0201",
-                  "name": "Engineering Mechanics ‐Statics",
-                  "date": "02.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-                  "grade": "2",
-                  "classrooms": "E‐124",
-                  "raw_session": "02/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0205",
-                  "name": "Mühendislik Mekaniği I",
-                  "date": "02.11.2026",
-                  "time": "11:00",
-                  "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-                  "grade": "2",
-                  "classrooms": "E‐348, E‐446, E‐139",
-                  "raw_session": "02/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0103",
-                  "name": "Malzeme Bilimi",
-                  "date": "05.11.2026",
-                  "time": "09:00",
-                  "instructor": "Doç. Dr. İSMAİL ÖZTÜRK",
-                  "grade": "1",
-                  "classrooms": "E‐104, E‐346, E‐124",
-                  "raw_session": "05/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0201",
-                  "name": "Elektronik I",
-                  "date": "04.11.2026",
-                  "time": "11:00",
-                  "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-                  "grade": "2",
-                  "classrooms": "E‐104, E‐346, E‐347",
-                  "raw_session": "04/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MKT0211",
-                  "name": "Elektronik I",
-                  "date": "04.11.2026",
-                  "time": "11:00",
-                  "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-                  "grade": "2",
-                  "classrooms": "E‐347",
-                  "raw_session": "04/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0105",
-                  "name": "Mekatronik Mühendisliğine Giriş",
-                  "date": "04.11.2026",
-                  "time": "13:00",
-                  "instructor": "Dr. Öğr. Üyesi OĞUZ MISIR",
-                  "grade": "1",
-                  "classrooms": "G‐154, G‐251, G‐Z54",
-                  "raw_session": "04/11/2026 13.00‐14.45"
-                },
-                {
-                  "code": "MEK0101",
-                  "name": "Bilgisayar Programlama I",
-                  "date": "06.11.2026",
-                  "time": "09:00",
-                  "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-                  "grade": "1",
-                  "classrooms": "G‐152, G‐Z54",
-                  "raw_session": "06/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0101",
-                  "name": "Bilgisayar Programlama I",
-                  "date": "06.11.2026",
-                  "time": "09:00",
-                  "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-                  "grade": "1",
-                  "classrooms": "G‐153, G‐154",
-                  "raw_session": "06/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0207",
-                  "name": "Sayısal Yöntemler",
-                  "date": "03.11.2026",
-                  "time": "11:00",
-                  "instructor": "Dr. Öğr. Üyesi İLHAN TUNÇ",
-                  "grade": "2",
-                  "classrooms": "E‐447, E‐448, E‐406",
-                  "raw_session": "03/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MAT0291",
-                  "name": "Diferansiyel Denklemler",
-                  "date": "05.11.2026",
-                  "time": "15:00",
-                  "instructor": "Dış Grv. MÜGE TOGAN",
-                  "grade": "2",
-                  "classrooms": "G‐Z04, G‐Z05, G‐Z51",
-                  "raw_session": "05/11/2026 15.00‐16.45"
-                },
-                {
-                  "code": "MEK0301",
-                  "name": "Elektrik Makineleri",
-                  "date": "03.11.2026",
-                  "time": "09:00",
-                  "instructor": "Prof. Dr. AHMET FENERCİOĞLU",
-                  "grade": "3",
-                  "classrooms": "E‐447, E‐103",
-                  "raw_session": "03/11/2026 09.00‐10.45"
-                },
-                {
-                  "code": "MEK0311",
-                  "name": "Ölçme Tekniği ve Enstrümantasyon",
-                  "date": "05.11.2026",
-                  "time": "11:00",
-                  "instructor": "Prof. Dr. AHMET MERT",
-                  "grade": "3",
-                  "classrooms": "G‐153, G‐Z53",
-                  "raw_session": "05/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "MEK0303",
-                  "name": "Kontrol Sistemleri II",
-                  "date": "01.11.2026",
-                  "time": "11:00",
-                  "instructor": "Prof. Dr. GÖKHAN GELEN",
-                  "grade": "3",
-                  "classrooms": "E‐140, E‐240, E‐404",
-                  "raw_session": "01/11/2026 11.00‐12.45"
-                },
-                {
-                  "code": "FZK0101",
-                  "name": "Fizik I",
-                  "date": "01.11.2026",
-                  "time": "11:00",
-                  "instructor": "Prof. Dr. SONGÜL AKBULUT ÖZEN",
-                  "grade": "1",
-                  "classrooms": "E‐348, E‐446, E‐125",
-                  "raw_session": "01/11/2026 11.00‐12.45"
-                }
-              ]
-            }
-          ],
-          "exam_items": [
-            {
-              "code": "MEK0309",
-              "name": "Olasılık ve İstatistik",
-              "date": "02.11.2026",
-              "time": "13:00",
-              "instructor": "Arş. Gör. Dr. FATİH ONAY",
-              "grade": "3",
-              "classrooms": "E‐346, E‐331",
-              "raw_session": "02/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MCH0111",
-              "name": "Introduction to Mechatronics Engineering",
-              "date": "04.11.2026",
-              "time": "13:00",
-              "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-              "grade": "1",
-              "classrooms": "G‐252",
-              "raw_session": "04/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MCH0113",
-              "name": "Computer Programming I",
-              "date": "06.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-              "grade": "1",
-              "classrooms": "G‐251",
-              "raw_session": "06/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MCH0313",
-              "name": "Electric Machines and Energy Conversion",
-              "date": "03.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. Dr. MERT YILMAZ",
-              "grade": "3",
-              "classrooms": "E‐331",
-              "raw_session": "03/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MAT0101",
-              "name": "Matematik I",
-              "date": "02.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-              "grade": "1",
-              "classrooms": "E‐348, E‐446, E‐124",
-              "raw_session": "02/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MAT0103",
-              "name": "Lineer Cebir",
-              "date": "03.11.2026",
-              "time": "09:00",
-              "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-              "grade": "1",
-              "classrooms": "E‐347, E‐348, E‐125",
-              "raw_session": "03/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MCH0315",
-              "name": "Measurement Techniques and Instrumentation",
-              "date": "05.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-              "grade": "3",
-              "classrooms": "G‐Z54",
-              "raw_session": "05/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0307",
-              "name": "Mikrodenetleyiciler",
-              "date": "04.11.2026",
-              "time": "09:00",
-              "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-              "grade": "3",
-              "classrooms": "E‐348, E‐125",
-              "raw_session": "04/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MKT0311",
-              "name": "Mikroişlemci Tabanlı Sistem Tasarımı",
-              "date": "04.11.2026",
-              "time": "09:00",
-              "instructor": "Doç. Dr. AHMET REMZİ ÖZCAN",
-              "grade": "3",
-              "classrooms": "E‐225",
-              "raw_session": "04/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0305",
-              "name": "Makine Elemanları",
-              "date": "06.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. MEHMET ONUR GENÇ",
-              "grade": "3",
-              "classrooms": "G‐153, G‐Z54",
-              "raw_session": "06/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0203",
-              "name": "Mantık Devreleri",
-              "date": "01.11.2026",
-              "time": "13:00",
-              "instructor": "Doç. Dr. MURAT PEKER",
-              "grade": "2",
-              "classrooms": "E‐446, E‐447, E‐448, E‐406",
-              "raw_session": "01/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MCH0311",
-              "name": "Control Systems II",
-              "date": "01.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-              "grade": "3",
-              "classrooms": "E‐241",
-              "raw_session": "01/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MECH0201",
-              "name": "Engineering Mechanics ‐Statics",
-              "date": "02.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-              "grade": "2",
-              "classrooms": "E‐124",
-              "raw_session": "02/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0205",
-              "name": "Mühendislik Mekaniği I",
-              "date": "02.11.2026",
-              "time": "11:00",
-              "instructor": "Doç. Dr. NURETTİN GÖKHAN ADAR",
-              "grade": "2",
-              "classrooms": "E‐348, E‐446, E‐139",
-              "raw_session": "02/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0103",
-              "name": "Malzeme Bilimi",
-              "date": "05.11.2026",
-              "time": "09:00",
-              "instructor": "Doç. Dr. İSMAİL ÖZTÜRK",
-              "grade": "1",
-              "classrooms": "E‐104, E‐346, E‐124",
-              "raw_session": "05/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0201",
-              "name": "Elektronik I",
-              "date": "04.11.2026",
-              "time": "11:00",
-              "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-              "grade": "2",
-              "classrooms": "E‐104, E‐346, E‐347",
-              "raw_session": "04/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MKT0211",
-              "name": "Elektronik I",
-              "date": "04.11.2026",
-              "time": "11:00",
-              "instructor": "Dr. Öğr. Üyesi EKREM DÜVEN",
-              "grade": "2",
-              "classrooms": "E‐347",
-              "raw_session": "04/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0105",
-              "name": "Mekatronik Mühendisliğine Giriş",
-              "date": "04.11.2026",
-              "time": "13:00",
-              "instructor": "Dr. Öğr. Üyesi OĞUZ MISIR",
-              "grade": "1",
-              "classrooms": "G‐154, G‐251, G‐Z54",
-              "raw_session": "04/11/2026 13.00‐14.45"
-            },
-            {
-              "code": "MEK0101",
-              "name": "Bilgisayar Programlama I",
-              "date": "06.11.2026",
-              "time": "09:00",
-              "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-              "grade": "1",
-              "classrooms": "G‐152, G‐Z54",
-              "raw_session": "06/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0101",
-              "name": "Bilgisayar Programlama I",
-              "date": "06.11.2026",
-              "time": "09:00",
-              "instructor": "Dr. Öğr. Üyesi SELMA YILMAZYILDIZ KAYAARMA",
-              "grade": "1",
-              "classrooms": "G‐153, G‐154",
-              "raw_session": "06/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0207",
-              "name": "Sayısal Yöntemler",
-              "date": "03.11.2026",
-              "time": "11:00",
-              "instructor": "Dr. Öğr. Üyesi İLHAN TUNÇ",
-              "grade": "2",
-              "classrooms": "E‐447, E‐448, E‐406",
-              "raw_session": "03/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MAT0291",
-              "name": "Diferansiyel Denklemler",
-              "date": "05.11.2026",
-              "time": "15:00",
-              "instructor": "Dış Grv. MÜGE TOGAN",
-              "grade": "2",
-              "classrooms": "G‐Z04, G‐Z05, G‐Z51",
-              "raw_session": "05/11/2026 15.00‐16.45"
-            },
-            {
-              "code": "MEK0301",
-              "name": "Elektrik Makineleri",
-              "date": "03.11.2026",
-              "time": "09:00",
-              "instructor": "Prof. Dr. AHMET FENERCİOĞLU",
-              "grade": "3",
-              "classrooms": "E‐447, E‐103",
-              "raw_session": "03/11/2026 09.00‐10.45"
-            },
-            {
-              "code": "MEK0311",
-              "name": "Ölçme Tekniği ve Enstrümantasyon",
-              "date": "05.11.2026",
-              "time": "11:00",
-              "instructor": "Prof. Dr. AHMET MERT",
-              "grade": "3",
-              "classrooms": "G‐153, G‐Z53",
-              "raw_session": "05/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "MEK0303",
-              "name": "Kontrol Sistemleri II",
-              "date": "01.11.2026",
-              "time": "11:00",
-              "instructor": "Prof. Dr. GÖKHAN GELEN",
-              "grade": "3",
-              "classrooms": "E‐140, E‐240, E‐404",
-              "raw_session": "01/11/2026 11.00‐12.45"
-            },
-            {
-              "code": "FZK0101",
-              "name": "Fizik I",
-              "date": "01.11.2026",
-              "time": "11:00",
-              "instructor": "Prof. Dr. SONGÜL AKBULUT ÖZEN",
-              "grade": "1",
-              "classrooms": "E‐348, E‐446, E‐125",
-              "raw_session": "01/11/2026 11.00‐12.45"
-            }
-          ]
-        }
-      ],
-      "last_checked": "13.12.2026 19:53"
+      "has_announcement": false,
+      "status": "PENDING",
+      "status_label": "Henüz Yayınlanmadı",
+      "announcements": [],
+      "last_checked": "14.12.2026 22:04"
     },
     "metalurji": {
       "key": "metalurji",
@@ -42419,7 +41333,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:04"
     },
     "polimer": {
       "key": "polimer",
@@ -43343,7 +42257,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:04"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -43817,7 +42731,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -44205,7 +43119,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -44653,7 +43567,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "ui": {
       "key": "ui",
@@ -45061,7 +43975,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -45529,7 +44443,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "utl": {
       "key": "utl",
@@ -46177,7 +45091,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "isletme": {
       "key": "isletme",
@@ -46605,7 +45519,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "imtb": {
       "key": "imtb",
@@ -46631,7 +45545,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -47359,7 +46273,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -47514,7 +46428,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "sehir": {
       "key": "sehir",
@@ -47540,7 +46454,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -47928,7 +46842,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:53"
+      "last_checked": "14.12.2026 22:05"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -48516,7 +47430,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:54"
+      "last_checked": "14.12.2026 22:05"
     },
     "orman": {
       "key": "orman",
@@ -48530,7 +47444,7 @@ window.EXAM_DATA = {
         {
           "title": "2026-2027 Güz Dönemi Ara Sınav Programı",
           "date": "09.10.2026",
-          "url": "https://of.btu.edu.tr//tr/orman/duyuru/detay/55078/2026-2027-güz-dönemi-ara-sınav-programı",
+          "url": "https://of.btu.edu.tr/tr/orman/duyuru/detay/55078/2026-2027-güz-dönemi-ara-sınav-programı",
           "files": [
             {
               "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
@@ -49264,7 +48178,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:54"
+      "last_checked": "14.12.2026 22:05"
     },
     "diy": {
       "key": "diy",
@@ -49518,7 +48432,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "13.12.2026 19:54"
+      "last_checked": "14.12.2026 22:05"
     },
     "gigm": {
       "key": "gigm",
@@ -49544,7 +48458,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "13.12.2026 19:54"
+      "last_checked": "14.12.2026 22:05"
     }
   }
 };

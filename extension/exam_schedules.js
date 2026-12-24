@@ -1,14 +1,14 @@
-// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 24.12.2026 12:14
+// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 24.12.2026 20:35
 window.EXAM_DATA = {
   "meta": {
     "term": "2026-2027 Güz Dönemi",
     "exam_type": "Ara Sınav (Vize)",
     "total_departments": 32,
-    "announced_count": 26,
-    "finalized_count": 25,
+    "announced_count": 25,
+    "finalized_count": 24,
     "draft_count": 1,
-    "not_announced_count": 6,
-    "last_updated": "24.12.2026 12:14"
+    "not_announced_count": 7,
+    "last_updated": "24.12.2026 20:35"
   },
   "departments": {
     "bilgisayar": {
@@ -597,7 +597,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:33"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -9507,7 +9507,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:33"
     },
     "cevre": {
       "key": "cevre",
@@ -10035,655 +10035,18 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:33"
     },
     "insaat": {
       "key": "insaat",
       "name": "İnşaat Mühendisliği",
       "faculty": "Mühendislik ve Doğa Bilimleri Fakültesi",
       "url": "https://mdbf.btu.edu.tr/tr/insaat",
-      "has_announcement": true,
-      "status": "FINAL",
-      "status_label": "Kesinleşmiş Program",
-      "announcements": [
-        {
-          "title": "2026-2027 Güz Dönemi Arasınav Programı",
-          "date": "19.10.2026",
-          "url": "https://mdbf.btu.edu.tr/tr/insaat/duyuru/detay/55174/2026-2027-güz-dönemi-arasınav-programı",
-          "files": [
-            {
-              "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
-              "url": "https://depo.btu.edu.tr/img/duyurular//1792401963_5594bdaf8893e0809f2e.pdf",
-              "ext": "pdf",
-              "exam_items": [
-                {
-                  "code": "FZK0101",
-                  "name": "Fizik I",
-                  "date": "01.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. MEHMET BÜYÜKYILDIZ",
-                  "grade": "1",
-                  "classrooms": "E-448, E-225, E-Z32",
-                  "raw_session": "01/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "MAT0291",
-                  "name": "Diferansiyal Denklemler",
-                  "date": "01.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Prof. Dr. ALİ BAŞHAN",
-                  "grade": "2",
-                  "classrooms": "G-153, G-154, G-251, G-252, G-Z54",
-                  "raw_session": "01/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0502",
-                  "name": "Yeni Nesil Düşük Karbonlu Bağlayıcı Sistemler",
-                  "date": "01.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi CAVİT ÇAĞATAY KIZILTEPE",
-                  "grade": "4",
-                  "classrooms": "E-431",
-                  "raw_session": "01/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0309",
-                  "name": "Sayısal Yöntemler",
-                  "date": "01.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Dr. Öğr. Üyesi GÖKHAN BARIŞ SAKCALI",
-                  "grade": "3",
-                  "classrooms": "G-153, G-154",
-                  "raw_session": "01/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "INS0431",
-                  "name": "Su Temini ve Dağıtımı",
-                  "date": "01.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Prof. Dr. EGEMEN ARAS",
-                  "grade": "4",
-                  "classrooms": "G-253",
-                  "raw_session": "01/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "INS0457",
-                  "name": "Depreme Dayanıklı Yapı Tasarımı",
-                  "date": "01.11.2026",
-                  "time": "15:00 - 16:45",
-                  "instructor": "Prof. Dr. İSA YÜKSEL",
-                  "grade": "4",
-                  "classrooms": "G-252",
-                  "raw_session": "01/11/2026 15.00-16.45"
-                },
-                {
-                  "code": "INS0503",
-                  "name": "Deneysel Zemin Mekaniği",
-                  "date": "01.11.2026",
-                  "time": "15:00 - 16:45",
-                  "instructor": "Prof. Dr. EGEMEN ARAS",
-                  "grade": "4",
-                  "classrooms": "G-151",
-                  "raw_session": "01/11/2026 15.00-16.45"
-                },
-                {
-                  "code": "KIM0193",
-                  "name": "Genel Kimya",
-                  "date": "02.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. ENDER GÖKHAN GECE",
-                  "grade": "1",
-                  "classrooms": "G-153, G-154",
-                  "raw_session": "02/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0311",
-                  "name": "Hidrolik",
-                  "date": "02.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi DAMLA YILMAZ ÇELİK",
-                  "grade": "3",
-                  "classrooms": "E-139, E-140, E-225",
-                  "raw_session": "02/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0203",
-                  "name": "Olasılık ve İstatistik",
-                  "date": "02.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Doç. Dr. BABAK VAHEDDOOST",
-                  "grade": "2",
-                  "classrooms": "G-Z04, G-Z52",
-                  "raw_session": "02/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0439",
-                  "name": "Öngerilmeli Beton",
-                  "date": "02.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Dr. Öğr. Üyesi ERKAN BİÇİCİ",
-                  "grade": "4",
-                  "classrooms": "E-225",
-                  "raw_session": "02/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "INS0107",
-                  "name": "Teknik Resim",
-                  "date": "03.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi CAVİT ÇAĞATAY KIZILTEPE",
-                  "grade": "1",
-                  "classrooms": "436A, 337",
-                  "raw_session": "03/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0107",
-                  "name": "Teknik Resim",
-                  "date": "03.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi CAVİT ÇAĞATAY KIZILTEPE",
-                  "grade": "1",
-                  "classrooms": "436A, 337",
-                  "raw_session": "03/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0465",
-                  "name": "Beton Yollar",
-                  "date": "03.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi AHMET MÜNİR ÖZDEMİR",
-                  "grade": "4",
-                  "classrooms": "E-240",
-                  "raw_session": "03/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0209",
-                  "name": "Dinamik",
-                  "date": "03.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Dr. Öğr. Üyesi DENİZ BİRLİK KAYI",
-                  "grade": "2",
-                  "classrooms": "G-252, G-253",
-                  "raw_session": "03/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "INS0501",
-                  "name": "Kompozit Yapı Elemanları",
-                  "date": "03.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Prof. Dr. ŞEREF DOĞUŞCAN AKBAŞ",
-                  "grade": "4",
-                  "classrooms": "G-254",
-                  "raw_session": "03/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "INS0443",
-                  "name": "Sonlu Elemanlar Yöntemine Giriş",
-                  "date": "03.11.2026",
-                  "time": "15:00 - 16:45",
-                  "instructor": "Dr. Öğr. Üyesi YUSUF ZİYA YÜKSEL",
-                  "grade": "4",
-                  "classrooms": "G-Z53",
-                  "raw_session": "03/11/2026 15.00-16.45"
-                },
-                {
-                  "code": "MAT0101",
-                  "name": "Matematik I",
-                  "date": "04.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. NİL ORHAN ERTAŞ",
-                  "grade": "1",
-                  "classrooms": "E-347, E-103",
-                  "raw_session": "04/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0301",
-                  "name": "Betonarme I",
-                  "date": "04.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. İSA YÜKSEL",
-                  "grade": "3",
-                  "classrooms": "E-447, E-448, E-431",
-                  "raw_session": "04/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0205",
-                  "name": "Mühendislik Ekonomisi",
-                  "date": "04.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi IŞIK ATEŞ KIRAL",
-                  "grade": "2",
-                  "classrooms": "E-446, E-447, E-125",
-                  "raw_session": "04/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0445",
-                  "name": "Özel Betonlar",
-                  "date": "04.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi MUSA YILDIRIM",
-                  "grade": "4",
-                  "classrooms": "E-103",
-                  "raw_session": "04/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0105",
-                  "name": "Mühendislik Jeolojisi",
-                  "date": "05.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi ERAY YILDIRIM",
-                  "grade": "1",
-                  "classrooms": "E-138, E-406",
-                  "raw_session": "05/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0305",
-                  "name": "Zemin Mekaniği II",
-                  "date": "05.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. EYÜBHAN AVCI",
-                  "grade": "3",
-                  "classrooms": "E-139, E-331",
-                  "raw_session": "05/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0201",
-                  "name": "Malzeme Bilimi",
-                  "date": "05.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi MUSA YILDIRIM",
-                  "grade": "2",
-                  "classrooms": "E-448, E-203, E-Z32",
-                  "raw_session": "05/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0101",
-                  "name": "İnşaat Mühendisliğine Giriş",
-                  "date": "06.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi SEDEF KOCAKAPLAN",
-                  "grade": "1",
-                  "classrooms": "E-446, E-406",
-                  "raw_session": "06/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "INS0207",
-                  "name": "Mukavemet I",
-                  "date": "06.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Prof. Dr. GÖKHAN ÖZDEMİR",
-                  "grade": "2",
-                  "classrooms": "G-Z04, G-Z05",
-                  "raw_session": "06/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "INS0303",
-                  "name": "Yapı Statiği II",
-                  "date": "06.11.2026",
-                  "time": "14:00 - 15:45",
-                  "instructor": "Doç. Dr. HACER BİLİR ÖZHAN",
-                  "grade": "3",
-                  "classrooms": "G-151, G-152",
-                  "raw_session": "06/11/2026 14.00-15.45"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "G-Z04",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "INS0313",
-                  "name": "Ulaşım I",
-                  "date": "07.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi AHMET MÜNİR ÖZDEMİR",
-                  "grade": "3",
-                  "classrooms": "G-151, G-Z54",
-                  "raw_session": "07/11/2026 09.00-10.45"
-                }
-              ]
-            }
-          ],
-          "exam_items": [
-            {
-              "code": "FZK0101",
-              "name": "Fizik I",
-              "date": "01.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. MEHMET BÜYÜKYILDIZ",
-              "grade": "1",
-              "classrooms": "E-448, E-225, E-Z32",
-              "raw_session": "01/11/2026 09.00-10.45"
-            },
-            {
-              "code": "MAT0291",
-              "name": "Diferansiyal Denklemler",
-              "date": "01.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Prof. Dr. ALİ BAŞHAN",
-              "grade": "2",
-              "classrooms": "G-153, G-154, G-251, G-252, G-Z54",
-              "raw_session": "01/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0502",
-              "name": "Yeni Nesil Düşük Karbonlu Bağlayıcı Sistemler",
-              "date": "01.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi CAVİT ÇAĞATAY KIZILTEPE",
-              "grade": "4",
-              "classrooms": "E-431",
-              "raw_session": "01/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0309",
-              "name": "Sayısal Yöntemler",
-              "date": "01.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Dr. Öğr. Üyesi GÖKHAN BARIŞ SAKCALI",
-              "grade": "3",
-              "classrooms": "G-153, G-154",
-              "raw_session": "01/11/2026 13.00-14.45"
-            },
-            {
-              "code": "INS0431",
-              "name": "Su Temini ve Dağıtımı",
-              "date": "01.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Prof. Dr. EGEMEN ARAS",
-              "grade": "4",
-              "classrooms": "G-253",
-              "raw_session": "01/11/2026 13.00-14.45"
-            },
-            {
-              "code": "INS0457",
-              "name": "Depreme Dayanıklı Yapı Tasarımı",
-              "date": "01.11.2026",
-              "time": "15:00 - 16:45",
-              "instructor": "Prof. Dr. İSA YÜKSEL",
-              "grade": "4",
-              "classrooms": "G-252",
-              "raw_session": "01/11/2026 15.00-16.45"
-            },
-            {
-              "code": "INS0503",
-              "name": "Deneysel Zemin Mekaniği",
-              "date": "01.11.2026",
-              "time": "15:00 - 16:45",
-              "instructor": "Prof. Dr. EGEMEN ARAS",
-              "grade": "4",
-              "classrooms": "G-151",
-              "raw_session": "01/11/2026 15.00-16.45"
-            },
-            {
-              "code": "KIM0193",
-              "name": "Genel Kimya",
-              "date": "02.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. ENDER GÖKHAN GECE",
-              "grade": "1",
-              "classrooms": "G-153, G-154",
-              "raw_session": "02/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0311",
-              "name": "Hidrolik",
-              "date": "02.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi DAMLA YILMAZ ÇELİK",
-              "grade": "3",
-              "classrooms": "E-139, E-140, E-225",
-              "raw_session": "02/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0203",
-              "name": "Olasılık ve İstatistik",
-              "date": "02.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Doç. Dr. BABAK VAHEDDOOST",
-              "grade": "2",
-              "classrooms": "G-Z04, G-Z52",
-              "raw_session": "02/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0439",
-              "name": "Öngerilmeli Beton",
-              "date": "02.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Dr. Öğr. Üyesi ERKAN BİÇİCİ",
-              "grade": "4",
-              "classrooms": "E-225",
-              "raw_session": "02/11/2026 13.00-14.45"
-            },
-            {
-              "code": "INS0107",
-              "name": "Teknik Resim",
-              "date": "03.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi CAVİT ÇAĞATAY KIZILTEPE",
-              "grade": "1",
-              "classrooms": "436A, 337",
-              "raw_session": "03/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0107",
-              "name": "Teknik Resim",
-              "date": "03.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi CAVİT ÇAĞATAY KIZILTEPE",
-              "grade": "1",
-              "classrooms": "436A, 337",
-              "raw_session": "03/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0465",
-              "name": "Beton Yollar",
-              "date": "03.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi AHMET MÜNİR ÖZDEMİR",
-              "grade": "4",
-              "classrooms": "E-240",
-              "raw_session": "03/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0209",
-              "name": "Dinamik",
-              "date": "03.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Dr. Öğr. Üyesi DENİZ BİRLİK KAYI",
-              "grade": "2",
-              "classrooms": "G-252, G-253",
-              "raw_session": "03/11/2026 13.00-14.45"
-            },
-            {
-              "code": "INS0501",
-              "name": "Kompozit Yapı Elemanları",
-              "date": "03.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Prof. Dr. ŞEREF DOĞUŞCAN AKBAŞ",
-              "grade": "4",
-              "classrooms": "G-254",
-              "raw_session": "03/11/2026 13.00-14.45"
-            },
-            {
-              "code": "INS0443",
-              "name": "Sonlu Elemanlar Yöntemine Giriş",
-              "date": "03.11.2026",
-              "time": "15:00 - 16:45",
-              "instructor": "Dr. Öğr. Üyesi YUSUF ZİYA YÜKSEL",
-              "grade": "4",
-              "classrooms": "G-Z53",
-              "raw_session": "03/11/2026 15.00-16.45"
-            },
-            {
-              "code": "MAT0101",
-              "name": "Matematik I",
-              "date": "04.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. NİL ORHAN ERTAŞ",
-              "grade": "1",
-              "classrooms": "E-347, E-103",
-              "raw_session": "04/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0301",
-              "name": "Betonarme I",
-              "date": "04.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. İSA YÜKSEL",
-              "grade": "3",
-              "classrooms": "E-447, E-448, E-431",
-              "raw_session": "04/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0205",
-              "name": "Mühendislik Ekonomisi",
-              "date": "04.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi IŞIK ATEŞ KIRAL",
-              "grade": "2",
-              "classrooms": "E-446, E-447, E-125",
-              "raw_session": "04/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0445",
-              "name": "Özel Betonlar",
-              "date": "04.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi MUSA YILDIRIM",
-              "grade": "4",
-              "classrooms": "E-103",
-              "raw_session": "04/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0105",
-              "name": "Mühendislik Jeolojisi",
-              "date": "05.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi ERAY YILDIRIM",
-              "grade": "1",
-              "classrooms": "E-138, E-406",
-              "raw_session": "05/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0305",
-              "name": "Zemin Mekaniği II",
-              "date": "05.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. EYÜBHAN AVCI",
-              "grade": "3",
-              "classrooms": "E-139, E-331",
-              "raw_session": "05/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0201",
-              "name": "Malzeme Bilimi",
-              "date": "05.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi MUSA YILDIRIM",
-              "grade": "2",
-              "classrooms": "E-448, E-203, E-Z32",
-              "raw_session": "05/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0101",
-              "name": "İnşaat Mühendisliğine Giriş",
-              "date": "06.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi SEDEF KOCAKAPLAN",
-              "grade": "1",
-              "classrooms": "E-446, E-406",
-              "raw_session": "06/11/2026 09.00-10.45"
-            },
-            {
-              "code": "INS0207",
-              "name": "Mukavemet I",
-              "date": "06.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Prof. Dr. GÖKHAN ÖZDEMİR",
-              "grade": "2",
-              "classrooms": "G-Z04, G-Z05",
-              "raw_session": "06/11/2026 11.00-12.45"
-            },
-            {
-              "code": "INS0303",
-              "name": "Yapı Statiği II",
-              "date": "06.11.2026",
-              "time": "14:00 - 15:45",
-              "instructor": "Doç. Dr. HACER BİLİR ÖZHAN",
-              "grade": "3",
-              "classrooms": "G-151, G-152",
-              "raw_session": "06/11/2026 14.00-15.45"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "G-Z04",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "INS0313",
-              "name": "Ulaşım I",
-              "date": "07.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi AHMET MÜNİR ÖZDEMİR",
-              "grade": "3",
-              "classrooms": "G-151, G-Z54",
-              "raw_session": "07/11/2026 09.00-10.45"
-            }
-          ]
-        }
-      ],
-      "last_checked": "24.12.2026 12:12"
+      "has_announcement": false,
+      "status": "PENDING",
+      "status_label": "Henüz Yayınlanmadı",
+      "announcements": [],
+      "last_checked": "24.12.2026 20:33"
     },
     "gida": {
       "key": "gida",
@@ -10694,7 +10057,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:33"
     },
     "fizik": {
       "key": "fizik",
@@ -10705,7 +10068,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:33"
     },
     "endustri": {
       "key": "endustri",
@@ -11293,582 +10656,6 @@ window.EXAM_DATA = {
           ]
         },
         {
-          "title": "2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Taslak Ara Sınav Programı",
-          "date": "09.10.2026",
-          "url": "https://mdbf.btu.edu.tr/tr/endustri/duyuru/detay/55077/2026-2027-eğitim-öğretim-yılı-güz-dönemi-taslak-ara-sınav-programı",
-          "files": [
-            {
-              "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
-              "url": "https://depo.btu.edu.tr/img/duyurular//1791548373_a777bc26f82bf6d5879f.pdf",
-              "ext": "pdf",
-              "exam_items": [
-                {
-                  "code": "ENM0101",
-                  "name": "Endüstri Mühendisliğine Giriş",
-                  "date": "04.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Arş. Gör. Dr. ASLIHAN KARAŞ ÇELİK",
-                  "grade": "1",
-                  "classrooms": "G-154, G-Z54",
-                  "raw_session": "04/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "MAT0103",
-                  "name": "Lineer Cebir",
-                  "date": "03.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-                  "grade": "1",
-                  "classrooms": "E-446, E-225",
-                  "raw_session": "03/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "FZK0101",
-                  "name": "Fizik I",
-                  "date": "01.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi HÜSEYİN DAĞ",
-                  "grade": "1",
-                  "classrooms": "E-104, E-346, E-347, E-124",
-                  "raw_session": "01/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0103",
-                  "name": "Bilgisayar Programlama",
-                  "date": "06.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi İLKNUR TÜKENMEZ",
-                  "grade": "1",
-                  "classrooms": "G-Z53",
-                  "raw_session": "06/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "ENM0103",
-                  "name": "Bilgisayar Programlama",
-                  "date": "06.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi İLKNUR TÜKENMEZ",
-                  "grade": "1",
-                  "classrooms": "G-Z52",
-                  "raw_session": "06/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "KIM0193",
-                  "name": "Genel Kimya",
-                  "date": "05.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi MUSTAFA SALİH HIZIR",
-                  "grade": "1",
-                  "classrooms": "G-Z04, G-Z52",
-                  "raw_session": "05/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "MAK0191",
-                  "name": "Bilgisayar Destekli Teknik Resim",
-                  "date": "01.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Dr. Öğr. Üyesi OSMAN BAYRAK",
-                  "grade": "1",
-                  "classrooms": "E-304",
-                  "raw_session": "01/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "MAT0101",
-                  "name": "Matematik I",
-                  "date": "02.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Prof. Dr. EMEL AŞICI",
-                  "grade": "1",
-                  "classrooms": "G-152, G-153",
-                  "raw_session": "02/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "ENM0203",
-                  "name": "Sistem Analizi",
-                  "date": "04.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Doç. Dr. HAMİD YILMAZ",
-                  "grade": "2",
-                  "classrooms": "G-Z05, G-Z51",
-                  "raw_session": "04/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "MAT0201",
-                  "name": "Diferansiyel Denklemler",
-                  "date": "03.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Doç. Dr. YÜCEL ÇENESİZ",
-                  "grade": "2",
-                  "classrooms": "G-153, G-154, G-251, G-252, G-Z52",
-                  "raw_session": "03/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "END0201",
-                  "name": "Malzeme Bilimi",
-                  "date": "01.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi BURAK KÜÇÜKELYAS",
-                  "grade": "2",
-                  "classrooms": "E-203",
-                  "raw_session": "01/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "ENM0201",
-                  "name": "Olasılık",
-                  "date": "05.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi İSMAİL ENES PARLAK",
-                  "grade": "2",
-                  "classrooms": "G-154, G-251",
-                  "raw_session": "05/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "ENM0205",
-                  "name": "Mühendislik Ekonomisi",
-                  "date": "07.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi MUHAMMET FEHMİ ÇAPANOĞLU",
-                  "grade": "2",
-                  "classrooms": "E-104, E-346",
-                  "raw_session": "07/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0207",
-                  "name": "Mesleki İngilizce",
-                  "date": "02.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Dr. Öğr. Üyesi MUHAMMET FEHMİ ÇAPANOĞLU",
-                  "grade": "2",
-                  "classrooms": "G-154, G-Z54",
-                  "raw_session": "02/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "G-Z04",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "END0302",
-                  "name": "Yönetim Bilgi Sistemleri",
-                  "date": "05.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Doç. Dr. GÜRKAN IŞIK",
-                  "grade": "3",
-                  "classrooms": "G-Z53",
-                  "raw_session": "05/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "ENM0325",
-                  "name": "Toplam Kalite Yönetimi",
-                  "date": "01.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Doç. Dr. HASAN ŞAHİN",
-                  "grade": "3",
-                  "classrooms": "E-331",
-                  "raw_session": "01/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "ENM0305",
-                  "name": "Sistem Simülasyonu",
-                  "date": "05.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Doç. Dr. KORAY ALTUN",
-                  "grade": "3",
-                  "classrooms": "E-204",
-                  "raw_session": "05/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "ENM0305",
-                  "name": "Sistem Simülasyonu",
-                  "date": "05.11.2026",
-                  "time": "15:00 - 16:45",
-                  "instructor": "Doç. Dr. KORAY ALTUN",
-                  "grade": "3",
-                  "classrooms": "E-204",
-                  "raw_session": "05/11/2026 15.00-16.45"
-                },
-                {
-                  "code": "ENM0319",
-                  "name": "Sistematik İnovasyon",
-                  "date": "03.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. KORAY ALTUN",
-                  "grade": "3",
-                  "classrooms": "G-Z54",
-                  "raw_session": "03/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0301",
-                  "name": "Yöneylem Araştırması I",
-                  "date": "02.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. YUNUS DEMİR",
-                  "grade": "3",
-                  "classrooms": "G-151, G-152, G-Z54",
-                  "raw_session": "02/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0317",
-                  "name": "Veri Bilimi",
-                  "date": "01.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi İSMAİL ENES PARLAK",
-                  "grade": "3",
-                  "classrooms": "E-404",
-                  "raw_session": "01/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0313",
-                  "name": "Endüstri 4.0 ve Akıllı Üretim Sistemleri",
-                  "date": "01.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Öğretim Görevlisi SERHAT KAAN",
-                  "grade": "3",
-                  "classrooms": "G-Z51",
-                  "raw_session": "01/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "ENM0303",
-                  "name": "Üretim Planlama ve Kontrol",
-                  "date": "06.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. AYTAÇ YILDIZ",
-                  "grade": "3",
-                  "classrooms": "E-346, E-103",
-                  "raw_session": "06/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0315",
-                  "name": "Yalın Üretim",
-                  "date": "03.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. AYTAÇ YILDIZ",
-                  "grade": "3",
-                  "classrooms": "G-Z53",
-                  "raw_session": "03/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "ENM0307",
-                  "name": "Ergonomi",
-                  "date": "04.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. ÖMER FARUK EFE",
-                  "grade": "3",
-                  "classrooms": "G-151, G-Z54",
-                  "raw_session": "04/11/2026 09.00-10.45"
-                }
-              ]
-            }
-          ],
-          "exam_items": [
-            {
-              "code": "ENM0101",
-              "name": "Endüstri Mühendisliğine Giriş",
-              "date": "04.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Arş. Gör. Dr. ASLIHAN KARAŞ ÇELİK",
-              "grade": "1",
-              "classrooms": "G-154, G-Z54",
-              "raw_session": "04/11/2026 11.00-12.45"
-            },
-            {
-              "code": "MAT0103",
-              "name": "Lineer Cebir",
-              "date": "03.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Arş. Gör. GÖKÇEN DİLAVER TUNÇ",
-              "grade": "1",
-              "classrooms": "E-446, E-225",
-              "raw_session": "03/11/2026 09.00-10.45"
-            },
-            {
-              "code": "FZK0101",
-              "name": "Fizik I",
-              "date": "01.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi HÜSEYİN DAĞ",
-              "grade": "1",
-              "classrooms": "E-104, E-346, E-347, E-124",
-              "raw_session": "01/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0103",
-              "name": "Bilgisayar Programlama",
-              "date": "06.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi İLKNUR TÜKENMEZ",
-              "grade": "1",
-              "classrooms": "G-Z53",
-              "raw_session": "06/11/2026 11.00-12.45"
-            },
-            {
-              "code": "ENM0103",
-              "name": "Bilgisayar Programlama",
-              "date": "06.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi İLKNUR TÜKENMEZ",
-              "grade": "1",
-              "classrooms": "G-Z52",
-              "raw_session": "06/11/2026 11.00-12.45"
-            },
-            {
-              "code": "KIM0193",
-              "name": "Genel Kimya",
-              "date": "05.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi MUSTAFA SALİH HIZIR",
-              "grade": "1",
-              "classrooms": "G-Z04, G-Z52",
-              "raw_session": "05/11/2026 09.00-10.45"
-            },
-            {
-              "code": "MAK0191",
-              "name": "Bilgisayar Destekli Teknik Resim",
-              "date": "01.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Dr. Öğr. Üyesi OSMAN BAYRAK",
-              "grade": "1",
-              "classrooms": "E-304",
-              "raw_session": "01/11/2026 13.00-14.45"
-            },
-            {
-              "code": "MAT0101",
-              "name": "Matematik I",
-              "date": "02.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Prof. Dr. EMEL AŞICI",
-              "grade": "1",
-              "classrooms": "G-152, G-153",
-              "raw_session": "02/11/2026 11.00-12.45"
-            },
-            {
-              "code": "ENM0203",
-              "name": "Sistem Analizi",
-              "date": "04.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Doç. Dr. HAMİD YILMAZ",
-              "grade": "2",
-              "classrooms": "G-Z05, G-Z51",
-              "raw_session": "04/11/2026 13.00-14.45"
-            },
-            {
-              "code": "MAT0201",
-              "name": "Diferansiyel Denklemler",
-              "date": "03.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Doç. Dr. YÜCEL ÇENESİZ",
-              "grade": "2",
-              "classrooms": "G-153, G-154, G-251, G-252, G-Z52",
-              "raw_session": "03/11/2026 11.00-12.45"
-            },
-            {
-              "code": "END0201",
-              "name": "Malzeme Bilimi",
-              "date": "01.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi BURAK KÜÇÜKELYAS",
-              "grade": "2",
-              "classrooms": "E-203",
-              "raw_session": "01/11/2026 11.00-12.45"
-            },
-            {
-              "code": "ENM0201",
-              "name": "Olasılık",
-              "date": "05.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi İSMAİL ENES PARLAK",
-              "grade": "2",
-              "classrooms": "G-154, G-251",
-              "raw_session": "05/11/2026 11.00-12.45"
-            },
-            {
-              "code": "ENM0205",
-              "name": "Mühendislik Ekonomisi",
-              "date": "07.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi MUHAMMET FEHMİ ÇAPANOĞLU",
-              "grade": "2",
-              "classrooms": "E-104, E-346",
-              "raw_session": "07/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0207",
-              "name": "Mesleki İngilizce",
-              "date": "02.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Dr. Öğr. Üyesi MUHAMMET FEHMİ ÇAPANOĞLU",
-              "grade": "2",
-              "classrooms": "G-154, G-Z54",
-              "raw_session": "02/11/2026 13.00-14.45"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "G-Z04",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "END0302",
-              "name": "Yönetim Bilgi Sistemleri",
-              "date": "05.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Doç. Dr. GÜRKAN IŞIK",
-              "grade": "3",
-              "classrooms": "G-Z53",
-              "raw_session": "05/11/2026 13.00-14.45"
-            },
-            {
-              "code": "ENM0325",
-              "name": "Toplam Kalite Yönetimi",
-              "date": "01.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Doç. Dr. HASAN ŞAHİN",
-              "grade": "3",
-              "classrooms": "E-331",
-              "raw_session": "01/11/2026 11.00-12.45"
-            },
-            {
-              "code": "ENM0305",
-              "name": "Sistem Simülasyonu",
-              "date": "05.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Doç. Dr. KORAY ALTUN",
-              "grade": "3",
-              "classrooms": "E-204",
-              "raw_session": "05/11/2026 13.00-14.45"
-            },
-            {
-              "code": "ENM0305",
-              "name": "Sistem Simülasyonu",
-              "date": "05.11.2026",
-              "time": "15:00 - 16:45",
-              "instructor": "Doç. Dr. KORAY ALTUN",
-              "grade": "3",
-              "classrooms": "E-204",
-              "raw_session": "05/11/2026 15.00-16.45"
-            },
-            {
-              "code": "ENM0319",
-              "name": "Sistematik İnovasyon",
-              "date": "03.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. KORAY ALTUN",
-              "grade": "3",
-              "classrooms": "G-Z54",
-              "raw_session": "03/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0301",
-              "name": "Yöneylem Araştırması I",
-              "date": "02.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. YUNUS DEMİR",
-              "grade": "3",
-              "classrooms": "G-151, G-152, G-Z54",
-              "raw_session": "02/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0317",
-              "name": "Veri Bilimi",
-              "date": "01.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi İSMAİL ENES PARLAK",
-              "grade": "3",
-              "classrooms": "E-404",
-              "raw_session": "01/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0313",
-              "name": "Endüstri 4.0 ve Akıllı Üretim Sistemleri",
-              "date": "01.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Öğretim Görevlisi SERHAT KAAN",
-              "grade": "3",
-              "classrooms": "G-Z51",
-              "raw_session": "01/11/2026 13.00-14.45"
-            },
-            {
-              "code": "ENM0303",
-              "name": "Üretim Planlama ve Kontrol",
-              "date": "06.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. AYTAÇ YILDIZ",
-              "grade": "3",
-              "classrooms": "E-346, E-103",
-              "raw_session": "06/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0315",
-              "name": "Yalın Üretim",
-              "date": "03.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. AYTAÇ YILDIZ",
-              "grade": "3",
-              "classrooms": "G-Z53",
-              "raw_session": "03/11/2026 09.00-10.45"
-            },
-            {
-              "code": "ENM0307",
-              "name": "Ergonomi",
-              "date": "04.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. ÖMER FARUK EFE",
-              "grade": "3",
-              "classrooms": "G-151, G-Z54",
-              "raw_session": "04/11/2026 09.00-10.45"
-            }
-          ]
-        },
-        {
           "title": "2026–2027 Eğitim-Öğretim Yılı Güz Yarıyılı Ara Sınav Mazeret Sınavları Duyurusu",
           "date": "01.12.2026",
           "url": "https://mdbf.btu.edu.tr/tr/endustri/duyuru/detay/55376/20262027-eğitim-öğretim-yılı-güz-yarıyılı-ara-sınav-mazeret-sınavları-duyurusu",
@@ -11889,7 +10676,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:33"
     },
     "elektrik": {
       "key": "elektrik",
@@ -11900,7 +10687,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:34"
     },
     "kimya": {
       "key": "kimya",
@@ -16271,7 +15058,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:34"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -23085,7 +21872,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:12"
+      "last_checked": "24.12.2026 20:34"
     },
     "makine": {
       "key": "makine",
@@ -27626,7 +26413,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "matematik": {
       "key": "matematik",
@@ -32708,7 +31495,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "mekatronik": {
       "key": "mekatronik",
@@ -32719,7 +31506,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "mekatroniking": {
       "key": "mekatroniking",
@@ -32730,7 +31517,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "metalurji": {
       "key": "metalurji",
@@ -37334,7 +36121,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "polimer": {
       "key": "polimer",
@@ -38258,7 +37045,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -39194,7 +37981,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -39582,7 +38369,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:34"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -40030,7 +38817,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "ui": {
       "key": "ui",
@@ -40438,7 +39225,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -40906,7 +39693,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "utl": {
       "key": "utl",
@@ -41554,7 +40341,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "isletme": {
       "key": "isletme",
@@ -41982,7 +40769,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "imtb": {
       "key": "imtb",
@@ -42008,7 +40795,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -42736,7 +41523,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -42891,7 +41678,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "sehir": {
       "key": "sehir",
@@ -42917,7 +41704,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 12:13"
+      "last_checked": "24.12.2026 20:35"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -43305,7 +42092,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:14"
+      "last_checked": "24.12.2026 20:35"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -43893,7 +42680,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:14"
+      "last_checked": "24.12.2026 20:35"
     },
     "orman": {
       "key": "orman",
@@ -44641,7 +43428,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:14"
+      "last_checked": "24.12.2026 20:35"
     },
     "diy": {
       "key": "diy",
@@ -44895,7 +43682,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 12:14"
+      "last_checked": "24.12.2026 20:35"
     },
     "gigm": {
       "key": "gigm",
@@ -44906,7 +43693,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 12:14"
+      "last_checked": "24.12.2026 20:35"
     }
   }
 };

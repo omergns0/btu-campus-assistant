@@ -1,4 +1,4 @@
-// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 24.12.2026 20:35
+// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 25.12.2026 12:06
 window.EXAM_DATA = {
   "meta": {
     "term": "2026-2027 Güz Dönemi",
@@ -8,7 +8,7 @@ window.EXAM_DATA = {
     "finalized_count": 24,
     "draft_count": 1,
     "not_announced_count": 7,
-    "last_updated": "24.12.2026 20:35"
+    "last_updated": "25.12.2026 12:06"
   },
   "departments": {
     "bilgisayar": {
@@ -597,7 +597,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:03"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -9507,7 +9507,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:03"
     },
     "cevre": {
       "key": "cevre",
@@ -10035,7 +10035,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:03"
     },
     "insaat": {
       "key": "insaat",
@@ -10046,7 +10046,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:03"
     },
     "gida": {
       "key": "gida",
@@ -10057,7 +10057,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:03"
     },
     "fizik": {
       "key": "fizik",
@@ -10068,7 +10068,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:04"
     },
     "endustri": {
       "key": "endustri",
@@ -10676,7 +10676,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 20:33"
+      "last_checked": "25.12.2026 12:04"
     },
     "elektrik": {
       "key": "elektrik",
@@ -10687,7 +10687,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "kimya": {
       "key": "kimya",
@@ -15058,7 +15058,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -21872,7 +21872,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "makine": {
       "key": "makine",
@@ -26413,7 +26413,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "matematik": {
       "key": "matematik",
@@ -31495,7 +31495,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "mekatronik": {
       "key": "mekatronik",
@@ -31506,7 +31506,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "mekatroniking": {
       "key": "mekatroniking",
@@ -31517,7 +31517,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "metalurji": {
       "key": "metalurji",
@@ -36121,7 +36121,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:04"
     },
     "polimer": {
       "key": "polimer",
@@ -36587,465 +36587,9 @@ window.EXAM_DATA = {
               "raw_session": "06/11/2026 16.00-17.00"
             }
           ]
-        },
-        {
-          "title": "26-27 Güz MDBF Arasınav Taslak Programı",
-          "date": "12.10.2026",
-          "url": "https://mdbf.btu.edu.tr//tr/polimer/duyuru/detay/55112/26-27-güz-mdbf-arasınav-taslak-programı",
-          "files": [
-            {
-              "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
-              "url": "https://depo.btu.edu.tr/img/duyurular//1791811660_279358ccf92d7816ea47.pdf",
-              "ext": "pdf",
-              "exam_items": [
-                {
-                  "code": "LPM0303",
-                  "name": "Plastik Parça Tasarımı ve Uygulamaları",
-                  "date": "04.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. FATMA DEMİRCİ",
-                  "grade": "3",
-                  "classrooms": "E-204",
-                  "raw_session": "04/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "FPE0309",
-                  "name": "Polymeric Composites",
-                  "date": "01.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. MERAL AKKOYUN KURTLU",
-                  "grade": "3",
-                  "classrooms": "G-252",
-                  "raw_session": "01/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "MMM0291",
-                  "name": "Malzeme Bilimi",
-                  "date": "02.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Doç. Dr. MERAL AKKOYUN KURTLU",
-                  "grade": "2",
-                  "classrooms": "E-240, E-431",
-                  "raw_session": "02/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "FPE0305",
-                  "name": "Rubber Materials",
-                  "date": "05.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Doç. Dr. ÖMER YUNUS GÜMÜŞ",
-                  "grade": "3",
-                  "classrooms": "G-Z52",
-                  "raw_session": "05/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "KİM0193",
-                  "name": "Genel Kimya",
-                  "date": "01.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. ÖMER YUNUS GÜMÜŞ",
-                  "grade": "1",
-                  "classrooms": "G-253, G-254",
-                  "raw_session": "01/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "LPM0307",
-                  "name": "Isı Transferi",
-                  "date": "03.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. PINAR TERZİOĞLU",
-                  "grade": "3",
-                  "classrooms": "G-Z51",
-                  "raw_session": "03/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "MAT0293",
-                  "name": "Olasılık ve İstatistik",
-                  "date": "06.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. SAVAŞ TARKUN",
-                  "grade": "2",
-                  "classrooms": "E-240, E-304",
-                  "raw_session": "06/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "LPM0203",
-                  "name": "Termodinamik",
-                  "date": "07.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Doç. Dr. YASİN ALTIN",
-                  "grade": "2",
-                  "classrooms": "G-254",
-                  "raw_session": "07/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "LPMT0309",
-                  "name": "Polimer Nanokompozitler",
-                  "date": "01.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Doç. Dr. YASİN ALTIN",
-                  "grade": "3",
-                  "classrooms": "E-304",
-                  "raw_session": "01/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "MAK0191",
-                  "name": "Bilgisayar Destekli Teknik Resim",
-                  "date": "02.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi AYTEN NUR YÜKSEL YILMAZ",
-                  "grade": "1",
-                  "classrooms": "E-204, E-305",
-                  "raw_session": "02/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "LPMT0311",
-                  "name": "Biyoesaslı Polimerler ve Uygulamaları",
-                  "date": "04.11.2026",
-                  "time": "15:00 - 16:45",
-                  "instructor": "Dr. Öğr. Üyesi DUYGU GAZİOĞLU RÜZGAR",
-                  "grade": "3",
-                  "classrooms": "G-Z52",
-                  "raw_session": "04/11/2026 15.00-16.45"
-                },
-                {
-                  "code": "KİM0195",
-                  "name": "Genel Kimya Laboratuvarı",
-                  "date": "04.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi ÖMER FARUK ÜNSAL",
-                  "grade": "1",
-                  "classrooms": "E-139, E-431",
-                  "raw_session": "04/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "LPMT0313",
-                  "name": "Polimer Esaslı Akıllı Malzemeler",
-                  "date": "02.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Dr. Öğr. Üyesi ÖMER FARUK ÜNSAL",
-                  "grade": "3",
-                  "classrooms": "G-Z54",
-                  "raw_session": "02/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "LPM0205",
-                  "name": "Mühendislik Mekaniği",
-                  "date": "08.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Dr. Öğr. Üyesi RECEP İLHAN",
-                  "grade": "2",
-                  "classrooms": "G-152",
-                  "raw_session": "08/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "LPM0101",
-                  "name": "Lif ve Polimer Mühendisliğine Giriş",
-                  "date": "03.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Dr. Öğr. Üyesi REYHAN ÖZDOĞAN TAŞÇI",
-                  "grade": "1",
-                  "classrooms": "G-Z04",
-                  "raw_session": "03/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "LPMT0303",
-                  "name": "Nanoteknoloji",
-                  "date": "01.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Prof. Dr. AYŞE BEDELOĞLU",
-                  "grade": "3",
-                  "classrooms": "G-152",
-                  "raw_session": "01/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "FPE0201",
-                  "name": "Structure and Properties of Fiber Forming Polymers",
-                  "date": "04.11.2026",
-                  "time": "13:00 - 14:45",
-                  "instructor": "Prof. Dr. HASAN BASRİ KOÇER",
-                  "grade": "2",
-                  "classrooms": "G-253",
-                  "raw_session": "04/11/2026 13.00-14.45"
-                },
-                {
-                  "code": "LPM0309",
-                  "name": "Polimer Katkıları",
-                  "date": "02.11.2026",
-                  "time": "09:00 - 10:45",
-                  "instructor": "Prof. Dr. KENAN YILDIRIM",
-                  "grade": "3",
-                  "classrooms": "G-251",
-                  "raw_session": "02/11/2026 09.00-10.45"
-                },
-                {
-                  "code": "FZK0101",
-                  "name": "Fizik I",
-                  "date": "01.11.2026",
-                  "time": "11:00 - 12:45",
-                  "instructor": "Prof. Dr. SONGÜL AKBULUT ÖZEN",
-                  "grade": "1",
-                  "classrooms": "E-104, E-346, E-347, E-124",
-                  "raw_session": "01/11/2026 11.00-12.45"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                },
-                {
-                  "code": "EDY0201",
-                  "name": "Eleştirel Düşünme Yöntemleri",
-                  "date": "06.11.2026",
-                  "time": "16:00 - 17:00",
-                  "instructor": "Prof. Dr. İBRAHİM DİLER",
-                  "grade": "2",
-                  "classrooms": "G-Z04",
-                  "raw_session": "06/11/2026 16.00-17.00"
-                }
-              ]
-            }
-          ],
-          "exam_items": [
-            {
-              "code": "LPM0303",
-              "name": "Plastik Parça Tasarımı ve Uygulamaları",
-              "date": "04.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. FATMA DEMİRCİ",
-              "grade": "3",
-              "classrooms": "E-204",
-              "raw_session": "04/11/2026 09.00-10.45"
-            },
-            {
-              "code": "FPE0309",
-              "name": "Polymeric Composites",
-              "date": "01.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. MERAL AKKOYUN KURTLU",
-              "grade": "3",
-              "classrooms": "G-252",
-              "raw_session": "01/11/2026 09.00-10.45"
-            },
-            {
-              "code": "MMM0291",
-              "name": "Malzeme Bilimi",
-              "date": "02.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Doç. Dr. MERAL AKKOYUN KURTLU",
-              "grade": "2",
-              "classrooms": "E-240, E-431",
-              "raw_session": "02/11/2026 11.00-12.45"
-            },
-            {
-              "code": "FPE0305",
-              "name": "Rubber Materials",
-              "date": "05.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Doç. Dr. ÖMER YUNUS GÜMÜŞ",
-              "grade": "3",
-              "classrooms": "G-Z52",
-              "raw_session": "05/11/2026 11.00-12.45"
-            },
-            {
-              "code": "KİM0193",
-              "name": "Genel Kimya",
-              "date": "01.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. ÖMER YUNUS GÜMÜŞ",
-              "grade": "1",
-              "classrooms": "G-253, G-254",
-              "raw_session": "01/11/2026 09.00-10.45"
-            },
-            {
-              "code": "LPM0307",
-              "name": "Isı Transferi",
-              "date": "03.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. PINAR TERZİOĞLU",
-              "grade": "3",
-              "classrooms": "G-Z51",
-              "raw_session": "03/11/2026 09.00-10.45"
-            },
-            {
-              "code": "MAT0293",
-              "name": "Olasılık ve İstatistik",
-              "date": "06.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. SAVAŞ TARKUN",
-              "grade": "2",
-              "classrooms": "E-240, E-304",
-              "raw_session": "06/11/2026 09.00-10.45"
-            },
-            {
-              "code": "LPM0203",
-              "name": "Termodinamik",
-              "date": "07.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Doç. Dr. YASİN ALTIN",
-              "grade": "2",
-              "classrooms": "G-254",
-              "raw_session": "07/11/2026 09.00-10.45"
-            },
-            {
-              "code": "LPMT0309",
-              "name": "Polimer Nanokompozitler",
-              "date": "01.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Doç. Dr. YASİN ALTIN",
-              "grade": "3",
-              "classrooms": "E-304",
-              "raw_session": "01/11/2026 11.00-12.45"
-            },
-            {
-              "code": "MAK0191",
-              "name": "Bilgisayar Destekli Teknik Resim",
-              "date": "02.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi AYTEN NUR YÜKSEL YILMAZ",
-              "grade": "1",
-              "classrooms": "E-204, E-305",
-              "raw_session": "02/11/2026 09.00-10.45"
-            },
-            {
-              "code": "LPMT0311",
-              "name": "Biyoesaslı Polimerler ve Uygulamaları",
-              "date": "04.11.2026",
-              "time": "15:00 - 16:45",
-              "instructor": "Dr. Öğr. Üyesi DUYGU GAZİOĞLU RÜZGAR",
-              "grade": "3",
-              "classrooms": "G-Z52",
-              "raw_session": "04/11/2026 15.00-16.45"
-            },
-            {
-              "code": "KİM0195",
-              "name": "Genel Kimya Laboratuvarı",
-              "date": "04.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi ÖMER FARUK ÜNSAL",
-              "grade": "1",
-              "classrooms": "E-139, E-431",
-              "raw_session": "04/11/2026 11.00-12.45"
-            },
-            {
-              "code": "LPMT0313",
-              "name": "Polimer Esaslı Akıllı Malzemeler",
-              "date": "02.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Dr. Öğr. Üyesi ÖMER FARUK ÜNSAL",
-              "grade": "3",
-              "classrooms": "G-Z54",
-              "raw_session": "02/11/2026 11.00-12.45"
-            },
-            {
-              "code": "LPM0205",
-              "name": "Mühendislik Mekaniği",
-              "date": "08.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Dr. Öğr. Üyesi RECEP İLHAN",
-              "grade": "2",
-              "classrooms": "G-152",
-              "raw_session": "08/11/2026 09.00-10.45"
-            },
-            {
-              "code": "LPM0101",
-              "name": "Lif ve Polimer Mühendisliğine Giriş",
-              "date": "03.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Dr. Öğr. Üyesi REYHAN ÖZDOĞAN TAŞÇI",
-              "grade": "1",
-              "classrooms": "G-Z04",
-              "raw_session": "03/11/2026 13.00-14.45"
-            },
-            {
-              "code": "LPMT0303",
-              "name": "Nanoteknoloji",
-              "date": "01.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Prof. Dr. AYŞE BEDELOĞLU",
-              "grade": "3",
-              "classrooms": "G-152",
-              "raw_session": "01/11/2026 13.00-14.45"
-            },
-            {
-              "code": "FPE0201",
-              "name": "Structure and Properties of Fiber Forming Polymers",
-              "date": "04.11.2026",
-              "time": "13:00 - 14:45",
-              "instructor": "Prof. Dr. HASAN BASRİ KOÇER",
-              "grade": "2",
-              "classrooms": "G-253",
-              "raw_session": "04/11/2026 13.00-14.45"
-            },
-            {
-              "code": "LPM0309",
-              "name": "Polimer Katkıları",
-              "date": "02.11.2026",
-              "time": "09:00 - 10:45",
-              "instructor": "Prof. Dr. KENAN YILDIRIM",
-              "grade": "3",
-              "classrooms": "G-251",
-              "raw_session": "02/11/2026 09.00-10.45"
-            },
-            {
-              "code": "FZK0101",
-              "name": "Fizik I",
-              "date": "01.11.2026",
-              "time": "11:00 - 12:45",
-              "instructor": "Prof. Dr. SONGÜL AKBULUT ÖZEN",
-              "grade": "1",
-              "classrooms": "E-104, E-346, E-347, E-124",
-              "raw_session": "01/11/2026 11.00-12.45"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
-              "raw_session": "06/11/2026 16.00-17.00"
-            },
-            {
-              "code": "EDY0201",
-              "name": "Eleştirel Düşünme Yöntemleri",
-              "date": "06.11.2026",
-              "time": "16:00 - 17:00",
-              "instructor": "Prof. Dr. İBRAHİM DİLER",
-              "grade": "2",
-              "classrooms": "G-Z04",
-              "raw_session": "06/11/2026 16.00-17.00"
-            }
-          ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:05"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -37981,7 +37525,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:05"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -38369,7 +37913,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:34"
+      "last_checked": "25.12.2026 12:05"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -38817,7 +38361,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "ui": {
       "key": "ui",
@@ -39225,7 +38769,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -39693,7 +39237,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "utl": {
       "key": "utl",
@@ -40341,7 +39885,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "isletme": {
       "key": "isletme",
@@ -40769,7 +40313,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "imtb": {
       "key": "imtb",
@@ -40795,7 +40339,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -41523,7 +41067,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -41678,7 +41222,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "sehir": {
       "key": "sehir",
@@ -41704,7 +41248,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -42092,7 +41636,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -42680,7 +42224,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "orman": {
       "key": "orman",
@@ -43428,7 +42972,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "diy": {
       "key": "diy",
@@ -43682,7 +43226,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:05"
     },
     "gigm": {
       "key": "gigm",
@@ -43693,7 +43237,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "24.12.2026 20:35"
+      "last_checked": "25.12.2026 12:06"
     }
   }
 };

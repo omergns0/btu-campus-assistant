@@ -7,7 +7,7 @@
     "finalized_count": 24,
     "draft_count": 1,
     "not_announced_count": 7,
-    "last_updated": "25.12.2026 12:06"
+    "last_updated": "25.12.2026 20:31"
   },
   "departments": {
     "bilgisayar": {
@@ -596,7 +596,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:03"
+      "last_checked": "25.12.2026 20:29"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -9506,7 +9506,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:03"
+      "last_checked": "25.12.2026 20:30"
     },
     "cevre": {
       "key": "cevre",
@@ -10034,7 +10034,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:03"
+      "last_checked": "25.12.2026 20:30"
     },
     "insaat": {
       "key": "insaat",
@@ -10045,7 +10045,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:03"
+      "last_checked": "25.12.2026 20:30"
     },
     "gida": {
       "key": "gida",
@@ -10056,7 +10056,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:03"
+      "last_checked": "25.12.2026 20:30"
     },
     "fizik": {
       "key": "fizik",
@@ -10067,7 +10067,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "endustri": {
       "key": "endustri",
@@ -10675,7 +10675,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "elektrik": {
       "key": "elektrik",
@@ -10686,7 +10686,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "kimya": {
       "key": "kimya",
@@ -15057,7 +15057,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -21871,7 +21871,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "makine": {
       "key": "makine",
@@ -26412,7 +26412,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "matematik": {
       "key": "matematik",
@@ -31494,7 +31494,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "mekatronik": {
       "key": "mekatronik",
@@ -31505,7 +31505,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "mekatroniking": {
       "key": "mekatroniking",
@@ -31516,7 +31516,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "metalurji": {
       "key": "metalurji",
@@ -36120,7 +36120,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:04"
+      "last_checked": "25.12.2026 20:30"
     },
     "polimer": {
       "key": "polimer",
@@ -36588,7 +36588,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -37524,7 +37524,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -37912,7 +37912,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -38360,7 +38360,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "ui": {
       "key": "ui",
@@ -38768,7 +38768,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -39236,7 +39236,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "utl": {
       "key": "utl",
@@ -39884,7 +39884,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "isletme": {
       "key": "isletme",
@@ -40312,7 +40312,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "imtb": {
       "key": "imtb",
@@ -40338,7 +40338,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -41066,7 +41066,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -41221,7 +41221,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "sehir": {
       "key": "sehir",
@@ -41247,7 +41247,7 @@
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -41635,7 +41635,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -42223,7 +42223,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "orman": {
       "key": "orman",
@@ -42971,7 +42971,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "diy": {
       "key": "diy",
@@ -43225,7 +43225,7 @@
           ]
         }
       ],
-      "last_checked": "25.12.2026 12:05"
+      "last_checked": "25.12.2026 20:31"
     },
     "gigm": {
       "key": "gigm",
@@ -43236,7 +43236,7 @@
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 12:06"
+      "last_checked": "25.12.2026 20:31"
     }
   }
 }

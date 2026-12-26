@@ -1,4 +1,4 @@
-// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 25.12.2026 20:31
+// BTÜ 2026-2027 Güz Ara Sınav Programları - Güncellendi: 26.12.2026 11:37
 window.EXAM_DATA = {
   "meta": {
     "term": "2026-2027 Güz Dönemi",
@@ -8,7 +8,7 @@ window.EXAM_DATA = {
     "finalized_count": 24,
     "draft_count": 1,
     "not_announced_count": 7,
-    "last_updated": "25.12.2026 20:31"
+    "last_updated": "26.12.2026 11:37"
   },
   "departments": {
     "bilgisayar": {
@@ -23,7 +23,7 @@ window.EXAM_DATA = {
         {
           "title": "2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Kesinleşmiş Ara Sınav Programı",
           "date": "19.10.2026",
-          "url": "https://mdbf.btu.edu.tr//tr/bilgisayar/duyuru/detay/55184/2026-2027-eğitim-öğretim-yılı-güz-dönemi-kesinleşmiş-ara-sınav-programı",
+          "url": "https://mdbf.btu.edu.tr/tr/bilgisayar/duyuru/detay/55184/2026-2027-eğitim-öğretim-yılı-güz-dönemi-kesinleşmiş-ara-sınav-programı",
           "files": [
             {
               "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
@@ -595,9 +595,585 @@ window.EXAM_DATA = {
               "raw_session": "06/11/2026 16.00-17.00"
             }
           ]
+        },
+        {
+          "title": "2026-2027 Eğitim-Öğretim Yılı Güz Dönemi Taslak Ara Sınav Programı",
+          "date": "11.10.2026",
+          "url": "https://mdbf.btu.edu.tr/tr/bilgisayar/duyuru/detay/55091/2026-2027-eğitim-öğretim-yılı-güz-dönemi-taslak-ara-sınav-programı",
+          "files": [
+            {
+              "title": "2026-2027 Güz Ara Sınav Programı (PDF)",
+              "url": "https://depo.btu.edu.tr/img/duyurular//1791750657_8082b5a54d6f12c638b2.pdf",
+              "ext": "pdf",
+              "exam_items": [
+                {
+                  "code": "MAT0103",
+                  "name": "Lineer Cebir",
+                  "date": "03.11.2026",
+                  "time": "13:00 - 14:45",
+                  "instructor": "Dış Grv. MÜGE TOGAN",
+                  "grade": "1",
+                  "classrooms": "G-Z05, G-151, G-Z53",
+                  "raw_session": "03/11/2026 13.00-14.45"
+                },
+                {
+                  "code": "MAT0101",
+                  "name": "Matematik I",
+                  "date": "04.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Doç. Dr. AYŞE BORAT",
+                  "grade": "1",
+                  "classrooms": "E-Z32, E-139, E-140, E-304",
+                  "raw_session": "04/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "MAT0291",
+                  "name": "Diferansiyel Denklemler",
+                  "date": "03.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Doç. Dr. BURHAN ALVEROĞLU",
+                  "grade": "2",
+                  "classrooms": "G-Z04, G-Z05, G-152, G-Z51",
+                  "raw_session": "03/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "BLM0312",
+                  "name": "Mikroişlemciler",
+                  "date": "01.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Doç. Dr. ERDEM YAVUZ",
+                  "grade": "3",
+                  "classrooms": "G-Z04, G-Z05",
+                  "raw_session": "01/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "MKT0213",
+                  "name": "Mantık Devreleri",
+                  "date": "04.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Doç. Dr. ERDEM YAVUZ",
+                  "grade": "2",
+                  "classrooms": "G-253, G-254",
+                  "raw_session": "04/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "MKT0213",
+                  "name": "Mantık Devreleri",
+                  "date": "04.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Doç. Dr. ERDEM YAVUZ",
+                  "grade": "2",
+                  "classrooms": "G-251, G-252",
+                  "raw_session": "04/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "BLM0111",
+                  "name": "Algoritmalar ve Programlama",
+                  "date": "02.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Doç. Dr. ERGÜN GÜMÜŞ",
+                  "grade": "1",
+                  "classrooms": "E-346, E-347",
+                  "raw_session": "02/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "BLM0111",
+                  "name": "Algoritmalar ve Programlama",
+                  "date": "02.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Doç. Dr. ERGÜN GÜMÜŞ",
+                  "grade": "1",
+                  "classrooms": "E-104, E-138",
+                  "raw_session": "02/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "BLM0364",
+                  "name": "Oyun Programlama",
+                  "date": "08.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Doç. Dr. İZZET FATİH ŞENTÜRK",
+                  "grade": "3",
+                  "classrooms": "G-Z52",
+                  "raw_session": "08/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "BLM0381",
+                  "name": "Kablosuz Ağlar",
+                  "date": "02.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Doç. Dr. İZZET FATİH ŞENTÜRK",
+                  "grade": "3",
+                  "classrooms": "G-252",
+                  "raw_session": "02/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "BLM0362",
+                  "name": "Makine Öğrenmesine Giriş",
+                  "date": "04.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Doç. Dr. KUBİLAY DEMİR",
+                  "grade": "3",
+                  "classrooms": "G-154",
+                  "raw_session": "04/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "MKT0211",
+                  "name": "Elektronik I",
+                  "date": "05.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Doç. Dr. KUBİLAY DEMİR",
+                  "grade": "2",
+                  "classrooms": "G-152, G-153",
+                  "raw_session": "05/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "BLM0211",
+                  "name": "Ayrık Yapılar",
+                  "date": "02.11.2026",
+                  "time": "15:00 - 16:45",
+                  "instructor": "Doç. Dr. MUSTAFA ÖZGÜR CİNGİZ",
+                  "grade": "2",
+                  "classrooms": "G-Z04, G-Z05, G-Z52",
+                  "raw_session": "02/11/2026 15.00-16.45"
+                },
+                {
+                  "code": "BLM0351",
+                  "name": "Python Programlama",
+                  "date": "02.11.2026",
+                  "time": "13:00 - 14:45",
+                  "instructor": "Doç. Dr. MUSTAFA ÖZGÜR CİNGİZ",
+                  "grade": "3",
+                  "classrooms": "E-138",
+                  "raw_session": "02/11/2026 13.00-14.45"
+                },
+                {
+                  "code": "BLM0212",
+                  "name": "Veri Yapıları",
+                  "date": "01.11.2026",
+                  "time": "13:00 - 14:45",
+                  "instructor": "Doç. Dr. VOLKAN ALTUNTAŞ",
+                  "grade": "2",
+                  "classrooms": "E-346, E-125",
+                  "raw_session": "01/11/2026 13.00-14.45"
+                },
+                {
+                  "code": "BLM0212",
+                  "name": "Veri Yapıları",
+                  "date": "01.11.2026",
+                  "time": "13:00 - 14:45",
+                  "instructor": "Doç. Dr. VOLKAN ALTUNTAŞ",
+                  "grade": "2",
+                  "classrooms": "E-104, E-124",
+                  "raw_session": "01/11/2026 13.00-14.45"
+                },
+                {
+                  "code": "BLM0357",
+                  "name": "Görsel Programlama",
+                  "date": "02.11.2026",
+                  "time": "15:00 - 16:45",
+                  "instructor": "Dr. Öğr. Üyesi HAYRİ VOLKAN AGUN",
+                  "grade": "3",
+                  "classrooms": "G-452",
+                  "raw_session": "02/11/2026 15.00-16.45"
+                },
+                {
+                  "code": "BLM0310",
+                  "name": "Biçimsel Diller ve Otomata Teorisi",
+                  "date": "03.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Dr. Öğr. Üyesi HAYRİ VOLKAN AGUN",
+                  "grade": "3",
+                  "classrooms": "E-104, E-346, E-124",
+                  "raw_session": "03/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "BLM0334",
+                  "name": "Algoritma Analizi ve Tasarımı",
+                  "date": "05.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Dr. Öğr. Üyesi SEÇKİN YILMAZ",
+                  "grade": "3",
+                  "classrooms": "G-Z04, G-151",
+                  "raw_session": "05/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "BLM0478",
+                  "name": "Derin Öğrenmeye Giriş",
+                  "date": "06.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Öğr. Gör. Dr. ABDULKADİR KORKMAZ",
+                  "grade": "3",
+                  "classrooms": "G-Z52",
+                  "raw_session": "06/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "BLM0481",
+                  "name": "Siber Güvenliğe Giriş",
+                  "date": "07.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Öğr. Gör. Dr. ABDULKADİR KORKMAZ",
+                  "grade": "3",
+                  "classrooms": "E-347, E-124",
+                  "raw_session": "07/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "FZK0101",
+                  "name": "Fizik I",
+                  "date": "01.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Prof. Dr. ASLI AYTEN KAYA",
+                  "grade": "1",
+                  "classrooms": "E-348, E-446, E-447, E-125",
+                  "raw_session": "01/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "MKT0211",
+                  "name": "Elektronik I",
+                  "date": "05.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Prof. Dr. HAYDAR ÖZKAN",
+                  "grade": "2",
+                  "classrooms": "G-151, G-Z54",
+                  "raw_session": "05/11/2026 09.00-10.45"
+                },
+                {
+                  "code": "EDY0201",
+                  "name": "Eleştirel Düşünme Yöntemleri",
+                  "date": "06.11.2026",
+                  "time": "16:00 - 17:00",
+                  "instructor": "Prof. Dr. İBRAHİM DİLER",
+                  "grade": "2",
+                  "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
+                  "raw_session": "06/11/2026 16.00-17.00"
+                },
+                {
+                  "code": "EDY0201",
+                  "name": "Eleştirel Düşünme Yöntemleri",
+                  "date": "06.11.2026",
+                  "time": "16:00 - 17:00",
+                  "instructor": "Prof. Dr. İBRAHİM DİLER",
+                  "grade": "2",
+                  "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
+                  "raw_session": "06/11/2026 16.00-17.00"
+                },
+                {
+                  "code": "EDY0201",
+                  "name": "Eleştirel Düşünme Yöntemleri",
+                  "date": "06.11.2026",
+                  "time": "16:00 - 17:00",
+                  "instructor": "Prof. Dr. İBRAHİM DİLER",
+                  "grade": "2",
+                  "classrooms": "G-Z04",
+                  "raw_session": "06/11/2026 16.00-17.00"
+                },
+                {
+                  "code": "BLM0101",
+                  "name": "Bilgisayar Mühendisliğine Giriş",
+                  "date": "05.11.2026",
+                  "time": "11:00 - 12:45",
+                  "instructor": "Prof. Dr. TURGAY TUGAY BİLGİN",
+                  "grade": "1",
+                  "classrooms": "G-Z05, G-152, G-Z51",
+                  "raw_session": "05/11/2026 11.00-12.45"
+                },
+                {
+                  "code": "BLM0365",
+                  "name": "Linux Araçları ve Kabuk Programlama",
+                  "date": "08.11.2026",
+                  "time": "09:00 - 10:45",
+                  "instructor": "Prof. Dr. TURGAY TUGAY BİLGİN",
+                  "grade": "3",
+                  "classrooms": "G-153",
+                  "raw_session": "08/11/2026 09.00-10.45"
+                }
+              ]
+            }
+          ],
+          "exam_items": [
+            {
+              "code": "MAT0103",
+              "name": "Lineer Cebir",
+              "date": "03.11.2026",
+              "time": "13:00 - 14:45",
+              "instructor": "Dış Grv. MÜGE TOGAN",
+              "grade": "1",
+              "classrooms": "G-Z05, G-151, G-Z53",
+              "raw_session": "03/11/2026 13.00-14.45"
+            },
+            {
+              "code": "MAT0101",
+              "name": "Matematik I",
+              "date": "04.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Doç. Dr. AYŞE BORAT",
+              "grade": "1",
+              "classrooms": "E-Z32, E-139, E-140, E-304",
+              "raw_session": "04/11/2026 09.00-10.45"
+            },
+            {
+              "code": "MAT0291",
+              "name": "Diferansiyel Denklemler",
+              "date": "03.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Doç. Dr. BURHAN ALVEROĞLU",
+              "grade": "2",
+              "classrooms": "G-Z04, G-Z05, G-152, G-Z51",
+              "raw_session": "03/11/2026 11.00-12.45"
+            },
+            {
+              "code": "BLM0312",
+              "name": "Mikroişlemciler",
+              "date": "01.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Doç. Dr. ERDEM YAVUZ",
+              "grade": "3",
+              "classrooms": "G-Z04, G-Z05",
+              "raw_session": "01/11/2026 11.00-12.45"
+            },
+            {
+              "code": "MKT0213",
+              "name": "Mantık Devreleri",
+              "date": "04.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Doç. Dr. ERDEM YAVUZ",
+              "grade": "2",
+              "classrooms": "G-253, G-254",
+              "raw_session": "04/11/2026 11.00-12.45"
+            },
+            {
+              "code": "MKT0213",
+              "name": "Mantık Devreleri",
+              "date": "04.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Doç. Dr. ERDEM YAVUZ",
+              "grade": "2",
+              "classrooms": "G-251, G-252",
+              "raw_session": "04/11/2026 11.00-12.45"
+            },
+            {
+              "code": "BLM0111",
+              "name": "Algoritmalar ve Programlama",
+              "date": "02.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Doç. Dr. ERGÜN GÜMÜŞ",
+              "grade": "1",
+              "classrooms": "E-346, E-347",
+              "raw_session": "02/11/2026 11.00-12.45"
+            },
+            {
+              "code": "BLM0111",
+              "name": "Algoritmalar ve Programlama",
+              "date": "02.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Doç. Dr. ERGÜN GÜMÜŞ",
+              "grade": "1",
+              "classrooms": "E-104, E-138",
+              "raw_session": "02/11/2026 11.00-12.45"
+            },
+            {
+              "code": "BLM0364",
+              "name": "Oyun Programlama",
+              "date": "08.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Doç. Dr. İZZET FATİH ŞENTÜRK",
+              "grade": "3",
+              "classrooms": "G-Z52",
+              "raw_session": "08/11/2026 09.00-10.45"
+            },
+            {
+              "code": "BLM0381",
+              "name": "Kablosuz Ağlar",
+              "date": "02.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Doç. Dr. İZZET FATİH ŞENTÜRK",
+              "grade": "3",
+              "classrooms": "G-252",
+              "raw_session": "02/11/2026 09.00-10.45"
+            },
+            {
+              "code": "BLM0362",
+              "name": "Makine Öğrenmesine Giriş",
+              "date": "04.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Doç. Dr. KUBİLAY DEMİR",
+              "grade": "3",
+              "classrooms": "G-154",
+              "raw_session": "04/11/2026 09.00-10.45"
+            },
+            {
+              "code": "MKT0211",
+              "name": "Elektronik I",
+              "date": "05.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Doç. Dr. KUBİLAY DEMİR",
+              "grade": "2",
+              "classrooms": "G-152, G-153",
+              "raw_session": "05/11/2026 09.00-10.45"
+            },
+            {
+              "code": "BLM0211",
+              "name": "Ayrık Yapılar",
+              "date": "02.11.2026",
+              "time": "15:00 - 16:45",
+              "instructor": "Doç. Dr. MUSTAFA ÖZGÜR CİNGİZ",
+              "grade": "2",
+              "classrooms": "G-Z04, G-Z05, G-Z52",
+              "raw_session": "02/11/2026 15.00-16.45"
+            },
+            {
+              "code": "BLM0351",
+              "name": "Python Programlama",
+              "date": "02.11.2026",
+              "time": "13:00 - 14:45",
+              "instructor": "Doç. Dr. MUSTAFA ÖZGÜR CİNGİZ",
+              "grade": "3",
+              "classrooms": "E-138",
+              "raw_session": "02/11/2026 13.00-14.45"
+            },
+            {
+              "code": "BLM0212",
+              "name": "Veri Yapıları",
+              "date": "01.11.2026",
+              "time": "13:00 - 14:45",
+              "instructor": "Doç. Dr. VOLKAN ALTUNTAŞ",
+              "grade": "2",
+              "classrooms": "E-346, E-125",
+              "raw_session": "01/11/2026 13.00-14.45"
+            },
+            {
+              "code": "BLM0212",
+              "name": "Veri Yapıları",
+              "date": "01.11.2026",
+              "time": "13:00 - 14:45",
+              "instructor": "Doç. Dr. VOLKAN ALTUNTAŞ",
+              "grade": "2",
+              "classrooms": "E-104, E-124",
+              "raw_session": "01/11/2026 13.00-14.45"
+            },
+            {
+              "code": "BLM0357",
+              "name": "Görsel Programlama",
+              "date": "02.11.2026",
+              "time": "15:00 - 16:45",
+              "instructor": "Dr. Öğr. Üyesi HAYRİ VOLKAN AGUN",
+              "grade": "3",
+              "classrooms": "G-452",
+              "raw_session": "02/11/2026 15.00-16.45"
+            },
+            {
+              "code": "BLM0310",
+              "name": "Biçimsel Diller ve Otomata Teorisi",
+              "date": "03.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Dr. Öğr. Üyesi HAYRİ VOLKAN AGUN",
+              "grade": "3",
+              "classrooms": "E-104, E-346, E-124",
+              "raw_session": "03/11/2026 09.00-10.45"
+            },
+            {
+              "code": "BLM0334",
+              "name": "Algoritma Analizi ve Tasarımı",
+              "date": "05.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Dr. Öğr. Üyesi SEÇKİN YILMAZ",
+              "grade": "3",
+              "classrooms": "G-Z04, G-151",
+              "raw_session": "05/11/2026 11.00-12.45"
+            },
+            {
+              "code": "BLM0478",
+              "name": "Derin Öğrenmeye Giriş",
+              "date": "06.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Öğr. Gör. Dr. ABDULKADİR KORKMAZ",
+              "grade": "3",
+              "classrooms": "G-Z52",
+              "raw_session": "06/11/2026 09.00-10.45"
+            },
+            {
+              "code": "BLM0481",
+              "name": "Siber Güvenliğe Giriş",
+              "date": "07.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Öğr. Gör. Dr. ABDULKADİR KORKMAZ",
+              "grade": "3",
+              "classrooms": "E-347, E-124",
+              "raw_session": "07/11/2026 09.00-10.45"
+            },
+            {
+              "code": "FZK0101",
+              "name": "Fizik I",
+              "date": "01.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Prof. Dr. ASLI AYTEN KAYA",
+              "grade": "1",
+              "classrooms": "E-348, E-446, E-447, E-125",
+              "raw_session": "01/11/2026 09.00-10.45"
+            },
+            {
+              "code": "MKT0211",
+              "name": "Elektronik I",
+              "date": "05.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Prof. Dr. HAYDAR ÖZKAN",
+              "grade": "2",
+              "classrooms": "G-151, G-Z54",
+              "raw_session": "05/11/2026 09.00-10.45"
+            },
+            {
+              "code": "EDY0201",
+              "name": "Eleştirel Düşünme Yöntemleri",
+              "date": "06.11.2026",
+              "time": "16:00 - 17:00",
+              "instructor": "Prof. Dr. İBRAHİM DİLER",
+              "grade": "2",
+              "classrooms": "E-104, E-346, E-347, E-348, E-446, E-447, E-448, E-Z32, E-138",
+              "raw_session": "06/11/2026 16.00-17.00"
+            },
+            {
+              "code": "EDY0201",
+              "name": "Eleştirel Düşünme Yöntemleri",
+              "date": "06.11.2026",
+              "time": "16:00 - 17:00",
+              "instructor": "Prof. Dr. İBRAHİM DİLER",
+              "grade": "2",
+              "classrooms": "G-Z04, G-Z05, G-151, G-152, G-153, G-154, G-251, G-252, G-253, G-254",
+              "raw_session": "06/11/2026 16.00-17.00"
+            },
+            {
+              "code": "EDY0201",
+              "name": "Eleştirel Düşünme Yöntemleri",
+              "date": "06.11.2026",
+              "time": "16:00 - 17:00",
+              "instructor": "Prof. Dr. İBRAHİM DİLER",
+              "grade": "2",
+              "classrooms": "G-Z04",
+              "raw_session": "06/11/2026 16.00-17.00"
+            },
+            {
+              "code": "BLM0101",
+              "name": "Bilgisayar Mühendisliğine Giriş",
+              "date": "05.11.2026",
+              "time": "11:00 - 12:45",
+              "instructor": "Prof. Dr. TURGAY TUGAY BİLGİN",
+              "grade": "1",
+              "classrooms": "G-Z05, G-152, G-Z51",
+              "raw_session": "05/11/2026 11.00-12.45"
+            },
+            {
+              "code": "BLM0365",
+              "name": "Linux Araçları ve Kabuk Programlama",
+              "date": "08.11.2026",
+              "time": "09:00 - 10:45",
+              "instructor": "Prof. Dr. TURGAY TUGAY BİLGİN",
+              "grade": "3",
+              "classrooms": "G-153",
+              "raw_session": "08/11/2026 09.00-10.45"
+            }
+          ]
         }
       ],
-      "last_checked": "25.12.2026 20:29"
+      "last_checked": "26.12.2026 11:34"
     },
     "biyomuh": {
       "key": "biyomuh",
@@ -9507,7 +10083,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "cevre": {
       "key": "cevre",
@@ -10035,7 +10611,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "insaat": {
       "key": "insaat",
@@ -10046,7 +10622,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "gida": {
       "key": "gida",
@@ -10057,7 +10633,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "fizik": {
       "key": "fizik",
@@ -10068,7 +10644,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "endustri": {
       "key": "endustri",
@@ -10676,7 +11252,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "elektrik": {
       "key": "elektrik",
@@ -10687,7 +11263,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "kimya": {
       "key": "kimya",
@@ -15058,7 +15634,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "kimyamuh": {
       "key": "kimyamuh",
@@ -21872,7 +22448,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:35"
     },
     "makine": {
       "key": "makine",
@@ -26413,7 +26989,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:36"
     },
     "matematik": {
       "key": "matematik",
@@ -31495,7 +32071,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:36"
     },
     "mekatronik": {
       "key": "mekatronik",
@@ -31506,7 +32082,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:36"
     },
     "mekatroniking": {
       "key": "mekatroniking",
@@ -31517,7 +32093,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:36"
     },
     "metalurji": {
       "key": "metalurji",
@@ -36121,7 +36697,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:30"
+      "last_checked": "26.12.2026 11:36"
     },
     "polimer": {
       "key": "polimer",
@@ -36589,7 +37165,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "veribilimi": {
       "key": "veribilimi",
@@ -37525,7 +38101,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "yapayzeka": {
       "key": "yapayzeka",
@@ -37913,7 +38489,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "sosyoloji": {
       "key": "sosyoloji",
@@ -38361,7 +38937,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "ui": {
       "key": "ui",
@@ -38769,7 +39345,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "ui_ing": {
       "key": "ui_ing",
@@ -39237,7 +39813,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "utl": {
       "key": "utl",
@@ -39885,7 +40461,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "isletme": {
       "key": "isletme",
@@ -40313,7 +40889,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "imtb": {
       "key": "imtb",
@@ -40339,7 +40915,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "psikoloji": {
       "key": "psikoloji",
@@ -41067,7 +41643,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "mimarlik": {
       "key": "mimarlik",
@@ -41222,7 +41798,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:36"
     },
     "sehir": {
       "key": "sehir",
@@ -41248,7 +41824,7 @@ window.EXAM_DATA = {
           "exam_items": []
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:37"
     },
     "peyzaj": {
       "key": "peyzaj",
@@ -41636,7 +42212,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:37"
     },
     "ormanendustri": {
       "key": "ormanendustri",
@@ -42224,7 +42800,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:37"
     },
     "orman": {
       "key": "orman",
@@ -42972,7 +43548,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:37"
     },
     "diy": {
       "key": "diy",
@@ -43226,7 +43802,7 @@ window.EXAM_DATA = {
           ]
         }
       ],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:37"
     },
     "gigm": {
       "key": "gigm",
@@ -43237,7 +43813,7 @@ window.EXAM_DATA = {
       "status": "PENDING",
       "status_label": "Henüz Yayınlanmadı",
       "announcements": [],
-      "last_checked": "25.12.2026 20:31"
+      "last_checked": "26.12.2026 11:37"
     }
   }
 };

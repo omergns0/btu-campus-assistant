@@ -791,6 +791,34 @@ const CLASSROOMS_DATA = {
       "start": "11:00",
       "end": "11:45",
       "status": "DOLU"
+    },
+    {
+      "day": "Perşembe",
+      "hour": 10,
+      "start": "10:00",
+      "end": "10:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Perşembe",
+      "hour": 11,
+      "start": "11:00",
+      "end": "11:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Salı",
+      "hour": 13,
+      "start": "13:00",
+      "end": "13:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Salı",
+      "hour": 14,
+      "start": "14:00",
+      "end": "14:45",
+      "status": "DOLU"
     }
   ],
   "E/446 M.Sinan Yer. (E Blok)": [
@@ -3710,6 +3738,48 @@ const CLASSROOMS_DATA = {
       "status": "DOLU"
     },
     {
+      "day": "Cuma",
+      "hour": 9,
+      "start": "09:00",
+      "end": "09:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Cuma",
+      "hour": 10,
+      "start": "10:00",
+      "end": "10:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Cuma",
+      "hour": 11,
+      "start": "11:00",
+      "end": "11:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Çarşamba",
+      "hour": 9,
+      "start": "09:00",
+      "end": "09:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Perşembe",
+      "hour": 10,
+      "start": "10:00",
+      "end": "10:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Perşembe",
+      "hour": 11,
+      "start": "11:00",
+      "end": "11:45",
+      "status": "DOLU"
+    },
+    {
       "day": "Pazartesi",
       "hour": 15,
       "start": "15:00",
@@ -4945,20 +5015,6 @@ const CLASSROOMS_DATA = {
     },
     {
       "day": "Salı",
-      "hour": 8,
-      "start": "08:00",
-      "end": "08:45",
-      "status": "DOLU"
-    },
-    {
-      "day": "Salı",
-      "hour": 9,
-      "start": "09:00",
-      "end": "09:45",
-      "status": "DOLU"
-    },
-    {
-      "day": "Salı",
       "hour": 10,
       "start": "10:00",
       "end": "10:45",
@@ -4969,6 +5025,20 @@ const CLASSROOMS_DATA = {
       "hour": 11,
       "start": "11:00",
       "end": "11:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Salı",
+      "hour": 8,
+      "start": "08:00",
+      "end": "08:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Salı",
+      "hour": 9,
+      "start": "09:00",
+      "end": "09:45",
       "status": "DOLU"
     },
     {
@@ -6157,20 +6227,6 @@ const CLASSROOMS_DATA = {
     },
     {
       "day": "Cuma",
-      "hour": 10,
-      "start": "10:00",
-      "end": "10:45",
-      "status": "DOLU"
-    },
-    {
-      "day": "Cuma",
-      "hour": 11,
-      "start": "11:00",
-      "end": "11:45",
-      "status": "DOLU"
-    },
-    {
-      "day": "Cuma",
       "hour": 14,
       "start": "14:00",
       "end": "14:45",
@@ -6188,6 +6244,20 @@ const CLASSROOMS_DATA = {
       "hour": 16,
       "start": "16:00",
       "end": "16:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Cuma",
+      "hour": 10,
+      "start": "10:00",
+      "end": "10:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Cuma",
+      "hour": 11,
+      "start": "11:00",
+      "end": "11:45",
       "status": "DOLU"
     }
   ],
@@ -6249,6 +6319,34 @@ const CLASSROOMS_DATA = {
       "status": "DOLU"
     },
     {
+      "day": "Salı",
+      "hour": 13,
+      "start": "13:00",
+      "end": "13:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Salı",
+      "hour": 14,
+      "start": "14:00",
+      "end": "14:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Salı",
+      "hour": 15,
+      "start": "15:00",
+      "end": "15:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Perşembe",
+      "hour": 16,
+      "start": "16:00",
+      "end": "16:45",
+      "status": "DOLU"
+    },
+    {
       "day": "Pazartesi",
       "hour": 9,
       "start": "09:00",
@@ -6326,21 +6424,7 @@ const CLASSROOMS_DATA = {
       "status": "DOLU"
     },
     {
-      "day": "Salı",
-      "hour": 13,
-      "start": "13:00",
-      "end": "13:45",
-      "status": "DOLU"
-    },
-    {
       "day": "Pazartesi",
-      "hour": 14,
-      "start": "14:00",
-      "end": "14:45",
-      "status": "DOLU"
-    },
-    {
-      "day": "Salı",
       "hour": 14,
       "start": "14:00",
       "end": "14:45",
@@ -6354,14 +6438,28 @@ const CLASSROOMS_DATA = {
       "status": "DOLU"
     },
     {
-      "day": "Salı",
+      "day": "Cuma",
+      "hour": 9,
+      "start": "09:00",
+      "end": "09:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Cuma",
+      "hour": 14,
+      "start": "14:00",
+      "end": "14:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Cuma",
       "hour": 15,
       "start": "15:00",
       "end": "15:45",
       "status": "DOLU"
     },
     {
-      "day": "Perşembe",
+      "day": "Cuma",
       "hour": 16,
       "start": "16:00",
       "end": "16:45",
@@ -6406,6 +6504,38 @@ const CLASSROOMS_DATA = {
       "hour": 16,
       "start": "16:00",
       "end": "16:45",
+      "status": "DOLU"
+    }
+  ],
+  "MS / G blok / 361": [
+    {
+      "day": "Çarşamba",
+      "hour": 9,
+      "start": "09:00",
+      "end": "09:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Çarşamba",
+      "hour": 10,
+      "start": "10:00",
+      "end": "10:45",
+      "status": "DOLU"
+    }
+  ],
+  "MS / G blok / 365": [
+    {
+      "day": "Perşembe",
+      "hour": 13,
+      "start": "13:00",
+      "end": "13:45",
+      "status": "DOLU"
+    },
+    {
+      "day": "Perşembe",
+      "hour": 14,
+      "start": "14:00",
+      "end": "14:45",
       "status": "DOLU"
     }
   ],
